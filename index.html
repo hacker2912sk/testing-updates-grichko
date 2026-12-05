@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<script src="/isr-gate.js?v=8"></script> 
+<script src="/isr-gate.js?v=10"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>ИСР — Индустриальный Сервер Работяг</title>
 <link id="favicon" rel="icon" type="image/png">
@@ -634,20 +634,6 @@ details.codex[open] summary .chevron { transform:rotate(45deg); }
 }
 
 /* ===== CHANNELS ===== */
-.chgroup { border:1px solid var(--line-strong);margin-bottom:12px;border-radius:var(--radius);overflow:hidden; }
-.chgroup-head { background:var(--ink);color:var(--yellow);padding:14px 20px;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:8px; }
-.chgroup-head .idx { font-family:'Space Mono',monospace;font-size:10px;color:var(--paper-2);border:1px solid var(--paper-2);padding:2px 5px; }
-.chgroup-count { margin-left:auto;font-family:'Space Mono',monospace;font-size:10px;color:var(--paper-2);opacity:.7; }
-.chgroup-desc { padding:10px 20px 0;font-size:13px;color:var(--ink-soft); }
-.ch-row { display:grid;grid-template-columns:200px 1fr;gap:12px;padding:11px 20px;border-top:1px solid var(--line);font-size:13px;transition:background .15s; }
-.ch-row:hover { background:var(--paper-2); }
-.ch-row:first-of-type { border-top:none;margin-top:12px; }
-.ch-row .ch-name { display:flex;align-items:center;gap:7px;font-family:'Space Mono',monospace;color:var(--yellow-deep);font-weight:700; }
-.ch-row .ch-desc { color:var(--ink-soft);line-height:1.6; }
-.chgroup-body { padding-bottom:14px; }
-.chgroup-chips { display:flex;flex-wrap:wrap;gap:8px;padding:12px 20px 18px; }
-.ch-chip { display:inline-flex;align-items:center;gap:6px;background:var(--paper-2);border:1px solid var(--line-strong);padding:7px 11px;font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-soft);transition:background .15s,color .15s,border-color .15s;border-radius:var(--radius); }
-.ch-chip:hover { background:var(--ink);color:var(--yellow);border-color:var(--ink); }
 
 /* ===== UPDATES ===== */
 .update-state { font-family:'Space Mono',monospace;font-size:13px;color:var(--ink-soft);padding:28px 0;text-align:center;border:1px dashed var(--line);border-radius:var(--radius); }
@@ -817,7 +803,6 @@ footer { background:var(--steel);color:var(--steel-text-dim);padding:40px 24px 0
 .bgfx-canvas-wrap svg { width:100%;height:100%;display:block; }
 .bgfx-shape { cursor:move; }
 .bgfx-shape.selected { outline:none; }
-.bgfx-handle { cursor:pointer; }
 .bgfx-toolbar { display:flex;gap:8px;flex-wrap:wrap;margin-top:10px; }
 .bgfx-list { display:flex;flex-direction:column;gap:6px;margin-top:10px;max-height:160px;overflow-y:auto; }
 .bgfx-item { display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:var(--radius);font-family:'Space Mono',monospace;font-size:11px;color:var(--ink-soft); }
@@ -840,8 +825,6 @@ footer { background:var(--steel);color:var(--steel-text-dim);padding:40px 24px 0
 .stt-btn { background:transparent;border:1px solid var(--line-strong);color:var(--ink-soft);font-family:'Space Mono',monospace;font-size:10px;padding:4px 8px;cursor:pointer;border-radius:var(--radius);transition:background .15s,color .15s; }
 .stt-btn:hover { background:var(--ink);color:var(--yellow);border-color:var(--ink); }
 .stt-btn.danger:hover { background:#e06b5a;color:#fff;border-color:#e06b5a; }
-
-.btn-full { width:100%;justify-content:center;display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13px;padding:11px 20px; }
 .btn-outline { background:transparent;border:2px solid var(--ink);color:var(--ink);font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:600;font-size:12px;cursor:pointer;padding:9px 16px;transition:background .15s,color .15s;border-radius:var(--radius); }
 .btn-outline:hover { background:var(--ink);color:var(--yellow); }
 .btn-danger { background:transparent;border:2px solid #e06b5a;color:#e06b5a;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:600;font-size:12px;cursor:pointer;padding:9px 16px;transition:background .15s,color .15s;border-radius:var(--radius); }
@@ -920,7 +903,6 @@ footer { background:var(--steel);color:var(--steel-text-dim);padding:40px 24px 0
   .tl-date { font-size:11px; }
   .law-row { grid-template-columns:1fr; gap:4px; }
   .law-row .code { font-size:11px; }
-  .ch-row { grid-template-columns:1fr; gap:4px; }
   .update-card { grid-template-columns:1fr; gap:10px; }
   .update-date { font-size:11px; }
 }
@@ -992,7 +974,8 @@ footer { background:var(--steel);color:var(--steel-text-dim);padding:40px 24px 0
 .pf-bal { display:inline-flex; flex-direction:column; align-items:flex-start; gap:2px; font:700 13px 'Space Mono',monospace; background:var(--yellow); color:var(--pf-on, var(--steel)); padding:5px 10px; border:1px solid var(--line-strong); }
 .pf-bal small { font-weight:400; font-size:11px; opacity:.8; }
 .pf-bal.off { background:transparent; color:var(--ink-soft); border-style:dashed; font-weight:400; }
-.pf-note { margin-top:8px; font-size:12px; color:#e06b5a; }
+.pf-note { margin-top:8px; font-size:12px; color:#e06b5a; white-space:pre-line; }
+/* причина отклонения картинки и ошибка описания: прямо под своим полем */
 .pf-actions { display:flex; gap:8px; flex-wrap:wrap; padding-top:14px; }
 .pf-cols { display:grid; grid-template-columns:1fr 1.5fr 1fr; }
 .pf-col { padding:16px 20px 22px; min-height:170px; min-width:0; }
@@ -1004,37 +987,7 @@ footer { background:var(--steel);color:var(--steel-text-dim);padding:40px 24px 0
 .pf-desc { font-size:14px; line-height:1.55; white-space:pre-wrap; word-break:break-word; margin:0; }
 .pf-empty { color:var(--ink-soft); font-style:italic; }
 /* редактор: заменяет три блока */
-.pf-editor { padding:18px 22px 22px; }
-.pf-editor h3 { font-size:14px; margin:0 0 4px; }
-.pf-hint { font-size:12px; color:var(--ink-soft); line-height:1.5; margin:0 0 14px; }
-.pf-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px 22px; }
-.pf-field { margin-bottom:6px; min-width:0; }
-.pf-field .pf-lbl { display:block; font:700 11px 'Space Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--yellow-deep); margin-bottom:6px; }
-.pf-field textarea { width:100%; min-height:84px; resize:vertical; font:13px/1.4 'IBM Plex Sans',sans-serif; }
-.pf-field input.input-text { width:100%; margin-bottom:6px; font:12px 'Space Mono',monospace; }
-.pf-count { font:11px 'Space Mono',monospace; color:var(--ink-soft); text-align:right; }
-.pf-radio { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:8px; font-size:13px; }
-.pf-radio label, .pf-check { display:flex; align-items:center; gap:6px; cursor:pointer; font-size:13px; }
-.pf-grad { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:12px; margin-bottom:6px; }
-.pf-grad input[type=color] { width:38px; height:28px; padding:0; border:1px solid var(--line-strong); background:none; cursor:pointer; }
-.pf-grad input[type=range] { flex:1; min-width:90px; accent-color:var(--yellow); }
-.pf-grad output { font:11px 'Space Mono',monospace; min-width:36px; }
-.pf-row { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
-.pf-row .btn-outline[disabled] { opacity:.5; cursor:not-allowed; }
-.pf-status { font-size:12px; margin-left:4px; align-self:center; }
-.pf-status.err { color:#e06b5a; }
 /* магазин бейджей (демо) */
-.pf-shop { margin-top:18px; background:var(--paper); border:2px solid var(--line-strong); padding:18px 22px 22px; box-shadow:0 10px 34px rgba(0,0,0,.18); }
-.pf-shop h3 { font-size:14px; margin:0 0 4px; }
-.pf-shop-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:12px; margin-top:12px; }
-.pf-item { border:1px solid var(--line-strong); padding:12px; display:flex; flex-direction:column; gap:6px; background:var(--paper-2); }
-.pf-item .ic { font-size:30px; line-height:1.25; }
-.pf-item .nm { font-weight:700; font-size:14px; }
-.pf-item .ds { font-size:12px; color:var(--ink-soft); flex:1; }
-.pf-item .pr { font:700 12px 'Space Mono',monospace; }
-.pf-item .pr.low { color:#e06b5a; }
-.pf-item .row { display:flex; gap:6px; flex-wrap:wrap; }
-.pf-item .btn-outline { font-size:11px; padding:6px 9px; }
 @media (max-width:760px){
   .pf-cols { grid-template-columns:1fr; }
   .pf-col + .pf-col { border-left:0; border-top:2px solid var(--line-strong); }
@@ -1045,7 +998,6 @@ footer { background:var(--steel);color:var(--steel-text-dim);padding:40px 24px 0
   .pf-head { padding:0 16px 16px; }
   .pf-ava { width:92px; height:92px; font-size:34px; }
   .pf-avawrap { margin-top:-46px; }
-  .pf-editor, .pf-shop { padding:16px; }
 }
 
 /* ---- этап 2: бейджи, картинки, магазин, админ-панель ---- */
@@ -1060,126 +1012,350 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
 .pf-bd.eq { border-color:var(--yellow); box-shadow:0 0 0 2px var(--yellow); }
 .pf-bd.mod { background:transparent; border-style:dashed; }
 .pf-bd-hint { margin-top:10px; font-size:11px; color:var(--ink-soft); }
-.pf-upl { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
-.pf-upl .btn-outline { font-size:11px; padding:6px 10px; }
-.pf-thumb { width:56px; height:56px; border:1px solid var(--line-strong); border-radius:50%; object-fit:cover; display:block; background:var(--paper-2); }
-.pf-shop-group { margin:18px 0 4px; font:700 14px 'Unbounded',sans-serif; }
-.pf-item { flex-direction:row !important; align-items:flex-start; gap:12px !important; }
-.pf-item .pic { width:64px; height:64px; border-radius:12px; overflow:hidden; flex:none; background:var(--paper); }
-.pf-item .pic img { width:100%; height:100%; object-fit:cover; display:block; }
-.pf-item .info { display:flex; flex-direction:column; gap:5px; min-width:0; flex:1; }
-.pf-item .nm { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
-.pf-shop-grid { grid-template-columns:repeat(auto-fill,minmax(260px,1fr)) !important; }
-.pf-tag { font:700 10px 'Space Mono',monospace; padding:2px 7px; border-radius:999px; background:var(--paper); border:1px solid var(--line-strong); }
-.pf-r-rare { color:#4f9dff; } .pf-r-epic { color:#ff8a3d; } .pf-r-legendary { color:#b57cff; }
-.pf-item .btn-outline[disabled] { opacity:.55; cursor:default; }
 /* блок магазина на главной */
-.shop-promo { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:20px 0 4px; padding:16px 18px; max-width:640px; border:1px solid var(--line-strong); border-left:4px solid var(--yellow); background:var(--paper-2); }
+/* вкладки магазина и кейсы */
+/* админ-панель */
+#profile, #pfShop { color:var(--ink); }
+#profile #pfSave { background:var(--yellow); color:var(--pf-on, var(--steel)); }
+#profile .pf-ava, #pfShop .pf-ava { color:var(--pf-on, var(--steel)); }
+
+/* ================= UI v2: редактор профиля, магазин, кейсы, админ-панель ================= */
+/* Цвета состояний. Всё остальное берётся из переменных темы (--paper, --ink, --yellow ...), поэтому оформление следует за темой сайта */
+:is(#profile, #pfShop, #pfReport, #staffpanel) { --ok:#2f9e5e; --warn:#d98a00; --bad:#d9483b; --info:#3f7fe0; }
+
+/* ---------- кнопки ---------- */
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:9px 16px; background:transparent; color:var(--ink);
+  border:2px solid var(--line-strong); border-radius:var(--radius); font:600 12px/1 'Oswald',sans-serif; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; cursor:pointer;
+  transition:transform .12s, box-shadow .12s, background .15s, color .15s, border-color .15s, filter .15s;
+}
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline:hover:not([disabled]) { background:var(--ink); color:var(--paper); }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline:focus-visible { outline:2px solid var(--yellow); outline-offset:2px; }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline[disabled] { opacity:.45; cursor:not-allowed; }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.primary, :is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.stf-primary,
+.pf-upl .btn-outline:first-child, .pf-actionbar #pfSave, #pfRepSend {
+  background:var(--yellow); border-color:var(--yellow); color:#1E1D18; box-shadow:0 3px 0 color-mix(in srgb, var(--yellow-deep) 80%, #000);
+}
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.primary:hover:not([disabled]), :is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.stf-primary:hover:not([disabled]),
+.pf-upl .btn-outline:first-child:hover:not([disabled]), .pf-actionbar #pfSave:hover:not([disabled]), #pfRepSend:hover:not([disabled]) { background:var(--yellow); color:#1E1D18; filter:brightness(1.07); transform:translateY(-1px); }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.primary:active:not([disabled]), .pf-actionbar #pfSave:active:not([disabled]) { transform:translateY(2px); box-shadow:0 1px 0 color-mix(in srgb, var(--yellow-deep) 80%, #000); }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.stf-danger { color:var(--bad); border-color:var(--bad); }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.stf-danger:hover:not([disabled]) { background:var(--bad); color:#fff; }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.sm { padding:6px 10px; font-size:11px; }
+:is(#profile, #pfShop, #pfReport, #staffpanel) .btn-outline.big { padding:15px 28px; font-size:14px; }
+:is(#profile, #pfShop, #pfReport, #staffpanel) [hidden] { display:none !important; }   /* display у кнопок перебивал атрибут hidden */
+.pf-upl .btn-outline { padding:8px 12px; }
+
+/* ---------- мелочи: подсказки, теги, чипы ---------- */
+.pf-hint { margin:6px 0 0; font-size:12.5px; line-height:1.55; color:var(--ink-soft); }
+.pf-status { font-size:12px; color:var(--ink-soft); }
+.pf-status.err { color:#d9483b; }
+.pf-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.pf-tag { display:inline-flex; align-items:center; padding:2px 9px; border:1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius:999px; font:600 10.5px/1.4 'Oswald',sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); white-space:nowrap; }
+.pf-r-rare { border-color:#4f9dff; color:#4f9dff; background:color-mix(in srgb, #4f9dff 12%, transparent); }
+.pf-r-epic { border-color:#ff8a3d; color:#ff8a3d; background:color-mix(in srgb, #ff8a3d 12%, transparent); }
+.pf-r-legendary { border-color:#b57cff; color:#b57cff; background:color-mix(in srgb, #b57cff 14%, transparent); }
+.stf-chip { --c:var(--ink-soft); display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border:1px solid var(--c); border-radius:999px; font:600 10.5px/1.35 'Oswald',sans-serif; letter-spacing:.07em; text-transform:uppercase; color:var(--ink); background:transparent; white-space:nowrap; }
+@supports (color:color-mix(in srgb, red, blue)) { .stf-chip { color:color-mix(in srgb, var(--c) 70%, var(--ink)); background:color-mix(in srgb, var(--c) 13%, transparent); border-color:color-mix(in srgb, var(--c) 55%, transparent); } }
+.stf-chip.ok { --c:#2f9e5e; } .stf-chip.warn { --c:#d98a00; } .stf-chip.bad { --c:#d9483b; } .stf-chip.info { --c:#3f7fe0; } .stf-chip.mute { --c:var(--ink-soft); }
+
+/* ---------- окна (магазин, жалоба) ---------- */
+.pf-modal { position:fixed; inset:0; z-index:3000; display:flex; justify-content:center; align-items:flex-start; padding:4vh 14px; overflow:auto; overscroll-behavior:contain; background:rgba(12,11,8,.66); backdrop-filter:blur(3px); }
+.pf-modal[hidden] { display:none !important; }
+.pf-modal-box { position:relative; width:100%; max-width:940px; padding:24px 28px 30px; background:var(--paper); color:var(--ink); border:2px solid var(--line-strong); border-top:4px solid var(--yellow); box-shadow:0 24px 70px rgba(0,0,0,.5); outline:none; animation:pfIn .22s ease both; }
+#pfReport .pf-modal-box { max-width:520px; }
+.pf-modal-box h3 { margin:0 44px 2px 0; font:800 20px 'Unbounded',sans-serif; text-transform:uppercase; letter-spacing:.02em; }
+.pf-modal-x { position:absolute; right:14px; top:14px; width:36px; height:36px; border:2px solid var(--line-strong); background:transparent; color:var(--ink); font-size:16px; cursor:pointer; transition:background .15s, color .15s; }
+.pf-modal-x:hover { background:var(--ink); color:var(--paper); }
+@keyframes pfIn { from { opacity:0; transform:translateY(10px); } }
+
+/* ---------- поля форм ---------- */
+.pf-field { display:flex; flex-direction:column; gap:6px; }
+.pf-lbl { display:flex; align-items:center; gap:8px; font:700 12px 'Oswald',sans-serif; letter-spacing:.13em; text-transform:uppercase; color:var(--ink); }
+.pf-lbl::before { content:''; width:8px; height:8px; background:var(--yellow); flex:none; }
+.pf-count { text-align:right; font:11px 'Space Mono',monospace; color:var(--ink-soft); }
+.pf-upmsg { margin-top:2px; font-size:12px; line-height:1.5; color:var(--ink-soft); }
+.pf-upmsg:empty { display:none; }
+.pf-upmsg.err { color:#d9483b; padding:8px 10px; border-left:3px solid currentColor; background:color-mix(in srgb, #d9483b 9%, transparent); }
+#pfReport textarea { min-height:88px; resize:vertical; }
+#pfReport .pf-field { margin-top:14px; }
+#pfReport .pf-hint { margin-top:14px; }
+#pfReport .pf-row { margin-top:16px; }
+
+/* ---------- редактор профиля ---------- */
+.pf-editor { padding:24px 26px 28px; border-top:2px solid var(--line-strong); background:color-mix(in srgb, var(--ink) 3%, transparent); }
+.pf-editor h3 { margin:0; font:800 16px 'Unbounded',sans-serif; text-transform:uppercase; letter-spacing:.03em; }
+.pf-editor > .pf-hint { margin:6px 0 18px; }
+.pf-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; }
+.pf-editor .pf-field { position:relative; gap:14px; padding:16px 16px 16px 20px; border:1px solid color-mix(in srgb, var(--line-strong) 26%, transparent); background:color-mix(in srgb, var(--ink) 4%, transparent); }
+.pf-editor .pf-field::before { content:''; position:absolute; left:-1px; top:-1px; bottom:-1px; width:4px; background:var(--yellow); }
+.pf-editor .pf-field:nth-child(4) { grid-column:span 2; }
+.pf-editor .pf-field .pf-hint { margin:-6px 0 0; }
+.pf-radio { display:flex; flex-wrap:wrap; gap:6px 14px; }
+@supports selector(:has(*)) {
+  .pf-radio { flex-wrap:nowrap; gap:0; border:1px solid var(--line-strong); }
+  .pf-radio label { position:relative; flex:1 1 0; display:flex; align-items:center; justify-content:center; padding:9px 6px; border-right:1px solid color-mix(in srgb, var(--line-strong) 40%, transparent); font:600 12px 'Oswald',sans-serif; letter-spacing:.05em; text-transform:uppercase; color:var(--ink-soft); cursor:pointer; user-select:none; transition:background .15s, color .15s; text-align:center; }
+  .pf-radio label:last-child { border-right:0; }
+  .pf-radio label input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+  .pf-radio label:hover { background:color-mix(in srgb, var(--ink) 8%, transparent); color:var(--ink); }
+  .pf-radio label:has(input:checked) { background:var(--yellow); color:#1E1D18; }
+  .pf-radio label:has(input:focus-visible) { outline:2px solid var(--yellow); outline-offset:-3px; }
+}
+.pf-grad { display:flex; align-items:center; gap:10px; }
+.pf-grad > span { font-size:12px; color:var(--ink-soft); min-width:64px; }
+.pf-grad output { min-width:46px; text-align:right; font:11px 'Space Mono',monospace; color:var(--ink-soft); }
+.pf-editor input[type=color], .pf-cr input[type=color] { -webkit-appearance:none; appearance:none; width:40px; height:34px; padding:3px; background:transparent; border:1px solid var(--line-strong); cursor:pointer; flex:none; }
+.pf-editor input[type=color]::-webkit-color-swatch-wrapper { padding:0; } .pf-editor input[type=color]::-webkit-color-swatch { border:0; }
+.pf-editor input[type=color]::-moz-color-swatch { border:0; }
+.pf-editor input[type=range] { -webkit-appearance:none; appearance:none; flex:1; min-width:0; height:20px; background:transparent; cursor:pointer; }
+.pf-editor input[type=range]::-webkit-slider-runnable-track { height:4px; background:color-mix(in srgb, var(--ink) 25%, transparent); }
+.pf-editor input[type=range]::-moz-range-track { height:4px; background:color-mix(in srgb, var(--ink) 25%, transparent); }
+.pf-editor input[type=range]::-webkit-slider-thumb { -webkit-appearance:none; width:16px; height:16px; margin-top:-6px; background:var(--yellow); border:2px solid #1E1D18; }
+.pf-editor input[type=range]::-moz-range-thumb { width:12px; height:12px; background:var(--yellow); border:2px solid #1E1D18; border-radius:0; }
+.pf-editor input[type=range]:focus-visible { outline:2px solid var(--yellow); outline-offset:2px; }
+.pf-upl { display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:12px; border:1px dashed color-mix(in srgb, var(--line-strong) 60%, transparent); background:color-mix(in srgb, var(--ink) 3%, transparent); }
+.pf-upl-hint { flex-basis:100%; font-size:11.5px; color:var(--ink-soft); }
+.pf-colors { display:flex; flex-direction:column; }
+.pf-cr { display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:10px; padding:9px 0; border-bottom:1px dashed color-mix(in srgb, var(--line-strong) 30%, transparent); font-size:13px; }
+.pf-cr:last-child { border-bottom:0; }
+.pf-check { display:flex; align-items:center; gap:10px; font-size:13px; line-height:1.4; cursor:pointer; }
+.pf-check input[type=checkbox] { -webkit-appearance:none; appearance:none; position:relative; flex:none; width:38px; height:22px; margin:0; border:2px solid var(--line-strong); background:transparent; cursor:pointer; transition:background .15s, border-color .15s; }
+.pf-check input[type=checkbox]::after { content:''; position:absolute; top:2px; left:2px; width:14px; height:14px; background:var(--ink); transition:transform .15s, background .15s; }
+.pf-check input[type=checkbox]:checked { background:var(--yellow); border-color:var(--yellow); }
+.pf-check input[type=checkbox]:checked::after { transform:translateX(16px); background:#1E1D18; }
+.pf-check input[type=checkbox]:focus-visible { outline:2px solid var(--yellow); outline-offset:2px; }
+.pf-cr .pf-check { font-size:12px; color:var(--ink-soft); }
+.pf-editor .pf-field:last-child { gap:12px; }
+.pf-actionbar { margin-top:18px; padding-top:16px; border-top:1px solid color-mix(in srgb, var(--line-strong) 30%, transparent); gap:12px; }
+.pf-actionbar #pfSave { padding:12px 26px; font-size:13px; }
+
+/* ---------- магазин: вкладки, баланс, карточки ---------- */
+.pf-tabs { display:flex; margin:16px 0 4px; border-bottom:2px solid var(--line-strong); }
+.pf-tabs button { position:relative; padding:12px 24px; background:transparent; border:0; color:var(--ink-soft); font:700 13px 'Oswald',sans-serif; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:color .15s, background .15s; }
+.pf-tabs button:hover:not(.on) { color:var(--ink); background:color-mix(in srgb, var(--ink) 6%, transparent); }
+.pf-tabs button.on { color:var(--ink); }
+.pf-tabs button.on::after { content:''; position:absolute; left:0; right:0; bottom:-2px; height:4px; background:var(--yellow); }
+.pf-tabs button:focus-visible { outline:2px solid var(--yellow); outline-offset:-2px; }
+.sh-coin { display:inline-block; flex:none; width:17px; height:17px; border-radius:50%; background:radial-gradient(circle at 35% 30%, #ffe88a, var(--yellow) 55%, #c99400); border:2px solid #8a6500; box-shadow:inset 0 0 0 2px rgba(255,255,255,.22); }
+.sh-bal { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 18px; margin:16px 0 4px; padding:14px 18px; border:1px solid color-mix(in srgb, var(--yellow) 55%, var(--line-strong)); border-left:5px solid var(--yellow); background:linear-gradient(110deg, color-mix(in srgb, var(--yellow) 22%, transparent), transparent 72%); }
+.sh-bal-l { display:flex; flex-direction:column; gap:3px; }
+.sh-bal-l span { font:700 11px 'Oswald',sans-serif; letter-spacing:.14em; text-transform:uppercase; }
+.sh-bal-l small { font-size:11.5px; color:var(--ink-soft); }
+.sh-bal-v { display:inline-flex; align-items:center; gap:9px; font:800 20px 'Unbounded',sans-serif; }
+.sh-group { display:flex; align-items:center; gap:10px; margin:26px 0 12px; font:700 13px 'Oswald',sans-serif; letter-spacing:.15em; text-transform:uppercase; }
+.sh-group::after { content:''; flex:1; height:1px; background:color-mix(in srgb, var(--line-strong) 30%, transparent); order:3; }
+.sh-group b { order:2; min-width:22px; padding:1px 7px; background:var(--ink); color:var(--paper); font:700 11px 'Space Mono',monospace; text-align:center; }
+.sh-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:14px; }
+.sh-item { --rc:var(--ink-soft); position:relative; display:flex; flex-direction:column; background:var(--paper-2); border:1px solid color-mix(in srgb, var(--line-strong) 28%, transparent); transition:transform .18s, box-shadow .18s, border-color .18s; }
+.sh-item.r-rare { --rc:#4f9dff; } .sh-item.r-epic { --rc:#ff8a3d; } .sh-item.r-legendary { --rc:#b57cff; } .sh-item.r-common { --rc:#b58a52; }
+.sh-item::before { content:''; position:absolute; left:0; right:0; top:0; height:4px; background:var(--rc); z-index:1; }
+.sh-item:hover { transform:translateY(-3px); border-color:var(--rc); box-shadow:0 12px 26px -10px color-mix(in srgb, var(--rc) 55%, rgba(0,0,0,.4)); }
+.sh-pic { position:relative; display:grid; place-items:center; height:118px; background:radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--rc) 30%, transparent), transparent 68%), color-mix(in srgb, var(--ink) 5%, transparent); }
+.sh-pic img { width:74px; height:74px; border-radius:15px; box-shadow:0 8px 18px rgba(0,0,0,.3); }
+.sh-own { position:absolute; left:10px; top:14px; padding:2px 9px; border-radius:999px; background:#2f9e5e; color:#fff; font:700 10px 'Oswald',sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.sh-info { flex:1; padding:12px 14px 0; }
+.sh-name { display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; font:700 14px 'IBM Plex Sans',sans-serif; }
+.sh-desc { margin-top:6px; font-size:12px; line-height:1.5; color:var(--ink-soft); }
+.sh-foot { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding:12px 14px 14px; }
+.sh-foot .sh-btn:only-child { flex:1; }
+.sh-price { display:inline-flex; align-items:center; flex-wrap:wrap; gap:4px 7px; font:700 15px 'Space Mono',monospace; }
+.sh-price small { flex-basis:100%; font:500 11px 'IBM Plex Sans',sans-serif; color:#d9483b; }
+.sh-price.low b { color:#d9483b; }
+
+/* ---------- кейсы ---------- */
+.cs-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:16px; margin-top:12px; }
+.cs-card { display:flex; flex-direction:column; padding:0; text-align:left; font:inherit; color:var(--ink); background:var(--paper-2); border:1px solid color-mix(in srgb, var(--line-strong) 28%, transparent); cursor:pointer; overflow:hidden; transition:transform .2s, box-shadow .2s, border-color .2s; }
+.cs-card:hover, .cs-card:focus-visible { transform:translateY(-4px); border-color:var(--yellow); box-shadow:0 16px 30px -12px rgba(0,0,0,.45); outline:none; }
+.cs-picwrap { display:grid; place-items:center; height:156px; background:radial-gradient(ellipse at 50% 72%, color-mix(in srgb, var(--yellow) 32%, transparent), transparent 66%), repeating-linear-gradient(135deg, transparent 0 14px, color-mix(in srgb, var(--ink) 4.5%, transparent) 14px 28px); }
+.cs-pic { width:80%; max-height:130px; object-fit:contain; filter:drop-shadow(0 12px 14px rgba(0,0,0,.3)); transition:transform .3s; }
+.cs-card:hover .cs-pic { transform:scale(1.07) rotate(-1.5deg); }
+.cs-card .cs-em { font-size:66px; line-height:1; }
+.cs-body { display:flex; flex-direction:column; gap:8px; flex:1; padding:14px 16px 16px; }
+.cs-card .nm { font:800 14px/1.25 'Unbounded',sans-serif; }
+.cs-card .ds { font-size:12px; line-height:1.5; color:var(--ink-soft); display:-webkit-box; -webkit-line-clamp:2; line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.cs-range { font:600 11px 'Space Mono',monospace; color:var(--yellow-deep); }
+.cs-foot { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:auto; padding-top:6px; }
+.cs-open { font:700 12px 'Oswald',sans-serif; letter-spacing:.1em; text-transform:uppercase; transition:color .15s, transform .15s; }
+.cs-card:hover .cs-open { color:var(--yellow-deep); transform:translateX(3px); }
+.cs-back { margin-top:14px; }
+.cs-hero { display:grid; grid-template-columns:minmax(170px, 300px) 1fr; gap:24px; align-items:center; margin:14px 0 16px; padding:18px 22px; border:1px solid color-mix(in srgb, var(--line-strong) 28%, transparent); background:linear-gradient(115deg, color-mix(in srgb, var(--yellow) 18%, transparent), transparent 65%), var(--paper-2); }
+.cs-hpic { display:grid; place-items:center; min-height:170px; background:radial-gradient(circle at 50% 58%, color-mix(in srgb, var(--yellow) 40%, transparent), transparent 66%); }
+.cs-ticon { width:100%; max-height:190px; object-fit:contain; filter:drop-shadow(0 14px 16px rgba(0,0,0,.32)); }
+.cs-ticon.cs-em { font-size:92px; line-height:1; width:auto; }
+.cs-title { margin:0; font:800 22px/1.2 'Unbounded',sans-serif; }
+.cs-desc { margin:8px 0 0; font-size:13.5px; line-height:1.55; color:var(--ink-soft); }
+.cs-act { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+.cs-roll { position:relative; overflow:hidden; margin:6px 0 12px; padding:18px 0; border:1px solid var(--line-strong); background:linear-gradient(180deg, color-mix(in srgb, var(--ink) 9%, transparent), color-mix(in srgb, var(--ink) 3%, transparent)); }
+.cs-roll::before { content:''; position:absolute; inset:0; z-index:2; pointer-events:none; background:linear-gradient(90deg, var(--paper) 0, transparent 13%, transparent 87%, var(--paper) 100%); }
+.cs-roll::after { content:''; position:absolute; top:0; bottom:0; left:50%; width:3px; margin-left:-1.5px; z-index:3; background:var(--yellow); box-shadow:0 0 14px var(--yellow); }
+.cs-mark { position:absolute; left:50%; z-index:4; width:0; height:0; margin-left:-9px; border-left:9px solid transparent; border-right:9px solid transparent; }
+.cs-mark.top { top:0; border-top:11px solid var(--yellow); }
+.cs-mark.bot { bottom:0; border-bottom:11px solid var(--yellow); }
+.cs-strip { display:flex; gap:10px; width:max-content; will-change:transform; }
+.cs-tile { --tc:color-mix(in srgb, var(--ink) 28%, transparent); width:116px; height:130px; flex:none; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:9px; padding:8px; text-align:center; overflow:hidden; background:linear-gradient(180deg, color-mix(in srgb, var(--tc) 14%, var(--paper)), var(--paper)); border:1px solid color-mix(in srgb, var(--ink) 18%, transparent); border-bottom:4px solid var(--tc); }
+.t-rare { --tc:#4f9dff; } .t-epic { --tc:#ff8a3d; } .t-legendary { --tc:#b57cff; }
+.cs-tile.t-legendary { box-shadow:0 0 18px color-mix(in srgb, var(--tc) 55%, transparent); }
+.cs-ic { position:relative; font-size:34px; line-height:1; }
+.cs-bimg { width:58px; height:58px; border-radius:13px; display:block; }
+.cs-lb { font:700 12px/1.25 'Space Mono',monospace; overflow-wrap:anywhere; }
+.cs-dot { position:absolute; right:-7px; bottom:-2px; width:13px; height:13px; border-radius:50%; background:var(--ink-soft); border:2px solid var(--paper); }
+.cs-result { --tc:var(--yellow); margin:14px 0; padding:20px 22px; text-align:center; font-size:14px; background:linear-gradient(180deg, color-mix(in srgb, var(--tc) 20%, var(--paper)), var(--paper)); border:2px solid var(--tc); box-shadow:0 0 30px color-mix(in srgb, var(--tc) 38%, transparent); animation:csPop .5s cubic-bezier(.2,.9,.3,1.25) both; }
+.cs-result b { display:block; font:800 18px/1.3 'Unbounded',sans-serif; }
+.cs-result .pf-hint { margin-top:8px; }
+@keyframes csPop { from { opacity:0; transform:scale(.92) translateY(10px); } }
+.cs-drops { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:10px; }
+.cs-drop { --tc:color-mix(in srgb, var(--ink) 25%, transparent); display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:12px; padding:10px 14px; background:var(--paper-2); border:1px solid color-mix(in srgb, var(--line-strong) 20%, transparent); border-left:4px solid var(--tc); }
+.cs-drop .cs-ic { font-size:27px; } .cs-drop .cs-bimg { width:40px; height:40px; border-radius:10px; }
+.cs-dtx b { display:block; font:700 13px 'Space Mono',monospace; }
+.cs-dtx small { font-size:10.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-soft); }
+.cs-drop.t-rare .cs-dtx small, .cs-drop.t-epic .cs-dtx small, .cs-drop.t-legendary .cs-dtx small { color:var(--tc); font-weight:600; }
+.cs-dch { min-width:66px; text-align:right; }
+.cs-dch b { font:700 13px 'Space Mono',monospace; }
+.cs-dch .bar { display:block; height:4px; margin-top:5px; background:color-mix(in srgb, var(--ink) 13%, transparent); }
+.cs-dch .bar i { display:block; height:100%; background:var(--tc, var(--ink-soft)); }
+.cs-recent ul { display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; }
+.cs-recent li { display:inline-flex; align-items:center; flex-wrap:wrap; gap:5px; padding:7px 12px; background:var(--paper-2); border:1px solid color-mix(in srgb, var(--line-strong) 22%, transparent); font-size:12px; }
+.cs-rl { padding:1px 8px; background:color-mix(in srgb, #ff8a3d 16%, transparent); color:#ff8a3d; font:700 11px 'Space Mono',monospace; }
+.cs-recent small { color:var(--ink-soft); }
+
+/* блок магазина на главной */
+.shop-promo { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin:20px 0 4px; padding:16px 20px; max-width:660px; border:1px solid var(--line-strong); border-left:5px solid var(--yellow); background:var(--paper-2); }
 .shop-promo[hidden] { display:none !important; }
 .shop-promo p { margin:6px 0 0; font-size:13px; line-height:1.5; color:var(--ink-soft); }
 .shop-promo .eyebrow { margin:0; }
-/* вкладки магазина и кейсы */
-.pf-tabs { display:flex; gap:6px; margin:12px 0 4px; border-bottom:2px solid var(--line-strong); padding-bottom:10px; }
-.pf-tabs button { font:700 12px 'Space Mono',monospace; letter-spacing:.08em; text-transform:uppercase; padding:8px 16px; background:transparent; color:var(--ink); border:1px solid var(--line-strong); cursor:pointer; }
-.pf-tabs button.on { background:var(--yellow); color:var(--pf-on, var(--steel)); border-color:var(--yellow); }
-.cs-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; margin-top:12px; }
-.cs-card { display:flex; flex-direction:column; align-items:flex-start; gap:6px; text-align:left; padding:16px; border:1px solid var(--line-strong); background:var(--paper-2); color:var(--ink); cursor:pointer; font:inherit; transition:transform .15s, border-color .15s; }
-.cs-card:hover, .cs-card:focus-visible { transform:translateY(-2px); border-color:var(--yellow); }
-.cs-card .cs-em { font-size:38px; line-height:1.1; width:auto; height:auto; }
-.cs-card .cs-pic { width:100%; height:104px; object-fit:contain; display:block; margin:0 0 4px; }
-.cs-title { display:flex; align-items:center; gap:12px; }
-.cs-ticon { height:56px; width:auto; max-width:120px; object-fit:contain; flex:none; }
-.cs-ticon.cs-em { font-size:34px; line-height:1; height:auto; max-width:none; }
-.cs-card .nm { font-weight:700; font-size:15px; }
-.cs-card .pr { font:700 12px 'Space Mono',monospace; }
-.cs-card .ds { font-size:12px; color:var(--ink-soft); }
-.cs-back { margin:12px 0 0; font-size:11px; padding:6px 10px; }
-.cs-title { font:700 18px 'Unbounded',sans-serif; margin:12px 0 2px; }
-.cs-roll { position:relative; overflow:hidden; margin:14px 0 10px; border:2px solid var(--line-strong); background:var(--paper-2); padding:10px 0; }
-.cs-roll::after { content:''; position:absolute; top:0; bottom:0; left:50%; width:3px; margin-left:-1.5px; background:var(--yellow); box-shadow:0 0 10px var(--yellow); z-index:2; pointer-events:none; }
-.cs-strip { display:flex; gap:8px; width:max-content; will-change:transform; }
-.cs-tile { width:112px; height:112px; flex:none; border:2px solid var(--line-strong); background:var(--paper); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; padding:6px; text-align:center; overflow:hidden; }
-.cs-tile .cs-ic { font-size:30px; line-height:1; width:auto; height:auto; flex:none; }
-.cs-tile img { width:54px; height:54px; border-radius:10px; display:block; }
-.cs-tile .cs-lb { font:700 11px 'Space Mono',monospace; line-height:1.2; word-break:break-word; }
-.cs-tile .cs-dot { width:12px; height:12px; border-radius:50%; background:var(--ink-soft); display:inline-block; }
-.t-rare { border-color:#4f9dff; } .t-epic { border-color:#ff8a3d; } .t-legendary { border-color:#b57cff; box-shadow:0 0 10px rgba(181,124,255,.5); }
-.cs-act { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; }
-.cs-result { margin:10px 0; padding:14px; border:2px solid var(--line-strong); background:var(--paper-2); font-size:14px; }
-.cs-result b { font-size:16px; }
-.cs-result.t-rare { border-color:#4f9dff; } .cs-result.t-epic { border-color:#ff8a3d; } .cs-result.t-legendary { border-color:#b57cff; }
-.cs-drops { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:8px; margin-top:8px; }
-.cs-drops .cs-tile { width:auto; height:auto; min-height:96px; }
-.cs-drops .cs-ch { font:11px 'Space Mono',monospace; color:var(--ink-soft); }
-.cs-recent { margin-top:16px; font-size:12px; color:var(--ink-soft); }
-.cs-recent li { margin:3px 0; }
-@media (prefers-reduced-motion: reduce) { .cs-card { transition:none; } }
-/* админ-панель */
-.stf-wrap { max-width:960px; margin:0 auto; padding:40px 0 30px; }
-.stf-box { background:var(--paper); border:2px solid var(--line-strong); box-shadow:0 10px 34px rgba(0,0,0,.18); padding:20px 22px 24px; }
-.stf-box h2 { font-size:22px; display:flex; gap:8px; align-items:center; }
-.stf-tabs { display:flex; gap:6px; flex-wrap:wrap; margin:14px 0; border-bottom:2px solid var(--line-strong); padding-bottom:10px; }
-.stf-tabs button { font:700 12px 'Space Mono',monospace; letter-spacing:.08em; text-transform:uppercase; padding:8px 14px; background:transparent; color:var(--ink); border:1px solid var(--line-strong); cursor:pointer; }
-.stf-tabs button.on { background:var(--yellow); color:var(--steel); border-color:var(--yellow); }
-.stf-row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; }
-.stf-row input.input-text, .stf-row select { font:12px 'Space Mono',monospace; min-width:0; }
-.stf-row input.grow { flex:1; min-width:160px; }
-.stf-card { border:1px solid var(--line-strong); padding:14px; margin-top:12px; background:var(--paper-2); }
-.stf-card h3 { font-size:15px; margin:0 0 4px; }
-.stf-meta { font-size:12px; color:var(--ink-soft); word-break:break-all; }
-.stf-sec { margin-top:14px; padding-top:12px; border-top:1px dashed var(--line-strong); }
-.stf-sec > b { display:block; font:700 11px 'Space Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--yellow-deep); margin-bottom:6px; }
-.stf-imgs { display:flex; gap:16px; flex-wrap:wrap; }
-.stf-img { display:flex; flex-direction:column; gap:4px; align-items:flex-start; font-size:12px; }
-.stf-img img { max-width:150px; max-height:70px; border:1px solid var(--line-strong); object-fit:cover; display:block; }
-.stf-danger { color:#e06b5a !important; border-color:#e06b5a !important; }
-.stf-table { width:100%; border-collapse:collapse; font-size:13px; }
-.stf-table th, .stf-table td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line-strong); vertical-align:middle; }
-.stf-table th { font:700 11px 'Space Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); }
-.stf-table input[type=number] { width:100px; font:12px 'Space Mono',monospace; }
-.stf-table img { width:34px; height:34px; border-radius:8px; vertical-align:middle; }
-.stf-scroll { overflow-x:auto; }
-.stf-card a { color:var(--yellow); }
-.stf-row select { max-width:260px; }
-#profile, #pfShop { color:var(--ink); }
-.pf-colors { display:grid; gap:8px; margin-top:10px; }
-.pf-cr { display:flex; align-items:center; gap:8px; font-size:13px; flex-wrap:wrap; }
-.pf-cr > span { min-width:150px; }
-.pf-cr input[type=color] { width:38px; height:28px; padding:0; border:1px solid var(--line-strong); background:none; cursor:pointer; }
-#profile .btn-outline, #pfShop .btn-outline { border-color:var(--yellow); color:var(--yellow); background:transparent; }
-#profile .btn-outline:hover:not([disabled]), #pfShop .btn-outline:hover:not([disabled]) { background:var(--yellow); color:var(--pf-on, var(--steel)); }
-#profile #pfSave { background:var(--yellow); color:var(--pf-on, var(--steel)); }
-#profile .pf-ava, #pfShop .pf-ava { color:var(--pf-on, var(--steel)); }
-.pf-modal { position:fixed; inset:0; z-index:3000; background:rgba(0,0,0,.62); display:flex; justify-content:center; align-items:flex-start; padding:4vh 14px; overflow:auto; }
-.pf-modal[hidden] { display:none !important; }
-.pf-modal-box { position:relative; width:100%; max-width:860px; background:var(--paper); border:2px solid var(--line-strong); border-top:4px solid var(--yellow); box-shadow:0 20px 60px rgba(0,0,0,.5); padding:20px 22px 24px; }
-.pf-modal-box h3 { font-size:16px; margin:0 40px 4px 0; }
-.pf-modal-x { position:absolute; right:12px; top:12px; width:34px; height:34px; border:1px solid var(--line-strong); background:transparent; color:var(--ink); font-size:16px; cursor:pointer; }
-.pf-modal-x:hover { background:var(--yellow); color:var(--pf-on, var(--steel)); }
-.stf-list { max-height:360px; overflow:auto; border:1px solid var(--line-strong); margin-top:6px; }
-.stf-urow { display:flex; align-items:center; gap:10px; width:100%; text-align:left; padding:8px 12px; border:0; border-bottom:1px solid var(--line-strong); background:transparent; color:var(--ink); cursor:pointer; font:inherit; }
-.stf-urow:hover { background:var(--paper-2); }
-.stf-urow[hidden] { display:none; }
-.stf-uava { width:32px; height:32px; border-radius:50%; overflow:hidden; background:var(--yellow); color:var(--steel); display:grid; place-items:center; font-weight:700; flex:none; }
-.stf-uava img { width:100%; height:100%; object-fit:cover; display:block; }
-.stf-utxt { display:flex; flex-direction:column; min-width:0; flex:1; }
-.stf-utxt small { font:11px 'Space Mono',monospace; color:var(--ink-soft); }
-.stf-more { padding:10px; text-align:center; font-size:12px; color:var(--ink-soft); }
-.stf-lrow { display:grid; grid-template-columns:150px 150px 190px 1fr; gap:4px 10px; padding:8px 12px; border-bottom:1px solid var(--line-strong); font-size:13px; align-items:baseline; }
-.stf-lrow:hover { background:var(--paper-2); }
-.stf-lrow[hidden] { display:none; }
+
+/* ---------- админ-панель ---------- */
+.stf-wrap { max-width:1040px; margin:0 auto; padding:40px 0 30px; }
+.stf-box { padding:24px 26px 28px; background:var(--paper); border:2px solid var(--line-strong); border-top:4px solid var(--yellow); box-shadow:0 10px 34px rgba(0,0,0,.18); }
+.stf-box h2 { display:flex; align-items:center; gap:10px; margin:0; font-size:22px; }
+.stf-tabs { display:flex; flex-wrap:wrap; gap:4px; margin:18px 0 20px; padding:4px; background:color-mix(in srgb, var(--ink) 6%, transparent); border:1px solid color-mix(in srgb, var(--line-strong) 22%, transparent); }
+.stf-tabs button { flex:1 1 auto; display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:11px 16px; border:0; background:transparent; color:var(--ink-soft); font:700 12px 'Oswald',sans-serif; letter-spacing:.1em; text-transform:uppercase; cursor:pointer; transition:background .15s, color .15s; }
+.stf-tabs button:hover:not(.on) { background:color-mix(in srgb, var(--ink) 8%, transparent); color:var(--ink); }
+.stf-tabs button.on { background:var(--yellow); color:#1E1D18; }
+.stf-tabs button:focus-visible { outline:2px solid var(--yellow); outline-offset:-2px; }
+.stf-cnt { display:inline-grid; place-items:center; min-width:20px; height:20px; padding:0 6px; border-radius:10px; background:#d9483b; color:#fff; font:700 11px 'Space Mono',monospace; }
+.stf-tabs button.on .stf-cnt { background:#1E1D18; color:var(--yellow); }
+.stf-row { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:10px; }
+.stf-row input.input-text, .stf-row select.input-text { width:auto; min-width:150px; }
+.stf-row input.grow { flex:1 1 220px; }
+.stf-hint { margin:0 0 14px; font-size:13px; line-height:1.6; color:var(--ink-soft); }
+.stf-notice { margin:0 0 14px; padding:12px 16px; border:1px solid #3f7fe0; border-left:5px solid #3f7fe0; background:color-mix(in srgb, #3f7fe0 10%, transparent); font-size:13px; line-height:1.5; }
+.stf-state { margin-top:10px; padding:28px; text-align:center; color:var(--ink-soft); border:1px dashed color-mix(in srgb, var(--line-strong) 35%, transparent); }
+.stf-more { padding:12px; text-align:center; font-size:12px; color:var(--ink-soft); }
+.stf-meta { margin-top:4px; font:11.5px/1.5 'Space Mono',monospace; color:var(--ink-soft); overflow-wrap:anywhere; }
+.stf-quote { margin-top:10px; padding:8px 14px; border-left:3px solid color-mix(in srgb, var(--ink) 35%, transparent); background:color-mix(in srgb, var(--ink) 5%, transparent); font-size:13px; line-height:1.5; }
+.stf-card { --c:color-mix(in srgb, var(--line-strong) 40%, transparent); margin-top:14px; padding:18px 20px; background:var(--paper-2); border:1px solid color-mix(in srgb, var(--line-strong) 24%, transparent); border-left:5px solid var(--c); }
+.stf-card h3 { margin:0; font:800 20px 'Unbounded',sans-serif; }
+.stf-rep.pending { --c:#d98a00; } .stf-rep.accepted { --c:#2f9e5e; } .stf-rep.rejected { --c:var(--ink-soft); }
+.stf-user { --c:var(--yellow); }
+.stf-bantop { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.stf-bantop b { font-size:15px; }
+.stf-list { max-height:440px; overflow:auto; margin-top:8px; border:1px solid color-mix(in srgb, var(--line-strong) 30%, transparent); background:var(--paper); }
+.stf-urow { display:flex; align-items:center; gap:12px; width:100%; padding:9px 14px; text-align:left; border:0; border-bottom:1px solid color-mix(in srgb, var(--line-strong) 14%, transparent); background:transparent; color:var(--ink); font:inherit; cursor:pointer; transition:background .12s; }
+.stf-urow:hover, .stf-urow:focus-visible { background:color-mix(in srgb, var(--yellow) 18%, transparent); outline:none; }
+.stf-urow[hidden], .stf-lrow[hidden] { display:none; }
+.stf-uava { display:grid; place-items:center; flex:none; width:36px; height:36px; border-radius:50%; overflow:hidden; background:var(--yellow); color:#1E1D18; font-weight:700; }
+.stf-uava img { width:100%; height:100%; object-fit:cover; }
+.stf-uava.big { width:66px; height:66px; font:800 26px 'Unbounded',sans-serif; border:3px solid var(--line-strong); }
+.stf-utxt { display:flex; flex-direction:column; flex:1; min-width:0; }
+.stf-utxt b { font-size:14px; } .stf-utxt small { font:11px 'Space Mono',monospace; color:var(--ink-soft); }
+.stf-go { color:var(--ink-soft); font-size:22px; line-height:1; }
+.stf-uhead { display:flex; align-items:flex-start; flex-wrap:wrap; gap:16px; }
+.stf-uwho { flex:1 1 260px; min-width:0; }
+.stf-chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.stf-copy { padding:0; border:0; background:transparent; color:var(--yellow-deep); font:600 11px 'IBM Plex Sans',sans-serif; text-decoration:underline; cursor:pointer; }
+.stf-panels { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; margin-top:18px; }
+.stf-panel { padding:14px 16px 16px; background:color-mix(in srgb, var(--paper) 72%, transparent); border:1px solid color-mix(in srgb, var(--line-strong) 20%, transparent); }
+.stf-panel.wide { grid-column:1 / -1; }
+.stf-panel h4 { display:flex; align-items:center; gap:8px; margin:0 0 12px; font:700 11px 'Oswald',sans-serif; letter-spacing:.15em; text-transform:uppercase; color:var(--ink-soft); }
+.stf-panel h4::before { content:''; width:8px; height:8px; background:var(--yellow); }
+.stf-panel > .stf-row:first-child { margin-top:0; }
+.stf-imgs { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.stf-thumb { display:grid; place-items:center; aspect-ratio:16/8; overflow:hidden; border:1px dashed color-mix(in srgb, var(--line-strong) 38%, transparent); background:color-mix(in srgb, var(--ink) 6%, transparent); font-size:12px; color:var(--ink-soft); }
+.stf-thumb img { width:100%; height:100%; object-fit:cover; }
+.stf-cap { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:7px; font-size:12px; font-weight:600; }
+.stf-bchips { display:flex; flex-wrap:wrap; gap:8px; }
+.stf-bchip { display:inline-flex; align-items:center; gap:8px; padding:4px 4px 4px 5px; background:var(--paper); border:1px solid color-mix(in srgb, var(--line-strong) 30%, transparent); font-size:12px; font-weight:600; }
+.stf-bchip img { width:24px; height:24px; border-radius:6px; }
+.stf-x { width:22px; height:22px; border:0; background:transparent; color:var(--ink-soft); font-size:17px; line-height:1; cursor:pointer; transition:background .12s, color .12s; }
+.stf-x:hover { background:#d9483b; color:#fff; }
+.stf-banline { font-weight:600; font-size:14px; line-height:1.5; }
+.stf-panel + .stf-notice, .stf-panel + .stf-hint { margin-top:14px; }
+.stf-bans { display:grid; gap:10px; margin-top:8px; }
+.stf-ban { display:flex; align-items:center; gap:16px; padding:14px 18px; background:var(--paper-2); border:1px solid color-mix(in srgb, var(--line-strong) 24%, transparent); border-left:5px solid #d9483b; }
+.stf-ban.profile { border-left-color:#d98a00; }
+.stf-banmain { flex:1; min-width:0; }
+.stf-bantop a { font:700 13px 'Space Mono',monospace; color:var(--ink); text-decoration:underline; cursor:pointer; }
+.stf-banwhy { margin-top:7px; font-size:14px; line-height:1.5; }
+.stf-rev { display:grid; grid-template-columns:minmax(180px, 270px) 1fr; gap:18px; align-items:start; }
+.stf-rev .th { width:100%; aspect-ratio:16/9; object-fit:cover; background:color-mix(in srgb, var(--ink) 8%, transparent); border:1px solid color-mix(in srgb, var(--line-strong) 30%, transparent); }
+.stf-time { height:5px; margin:12px 0 6px; background:color-mix(in srgb, var(--ink) 13%, transparent); }
+.stf-time i { display:block; height:100%; background:#2f9e5e; transition:width .3s; }
+.stf-time.low i { background:#d9483b; }
+.stf-lrow { display:grid; grid-template-columns:140px minmax(170px, 250px) 130px minmax(0,1fr); gap:6px 14px; align-items:center; padding:10px 16px; border-bottom:1px solid color-mix(in srgb, var(--line-strong) 14%, transparent); font-size:13px; }
+.stf-lrow:hover { background:color-mix(in srgb, var(--ink) 4%, transparent); }
 .stf-lrow .t { font:11px 'Space Mono',monospace; color:var(--ink-soft); }
-.stf-lrow .act { font-weight:700; }
-.stf-lrow .act.ai { color:var(--yellow); }
-.stf-lrow a { color:var(--yellow); cursor:pointer; text-decoration:underline; word-break:break-all; }
-.stf-lrow .det { color:var(--ink-soft); overflow-wrap:anywhere; }
-.stf-rev { display:flex; gap:14px; flex-wrap:wrap; align-items:flex-start; }
-.stf-rev .th { width:220px; height:110px; border:1px solid var(--line-strong); background:var(--paper-2); object-fit:cover; display:block; flex:none; }
-.stf-rev .inf { flex:1; min-width:220px; display:flex; flex-direction:column; gap:6px; }
-.stf-cat { display:inline-block; font:700 10px 'Space Mono',monospace; padding:2px 7px; border:1px solid #e06b5a; color:#e06b5a; border-radius:999px; margin-right:5px; }
-.stf-note { font-size:12px; color:var(--ink-soft); }
-@media (max-width:760px){ .stf-lrow { grid-template-columns:1fr 1fr; } .stf-lrow .det { grid-column:1 / -1; } }
-.stf-state { text-align:center; color:var(--ink-soft); padding:20px; }
+.stf-lrow .who { color:var(--ink-soft); }
+.stf-lrow .act .stf-chip { white-space:normal; line-height:1.25; }
+.stf-lrow .det a { font-weight:600; text-decoration:underline; cursor:pointer; }
+.stf-scroll { overflow-x:auto; }
+.stf-table { width:100%; border-collapse:collapse; font-size:13px; }
+.stf-table th { padding:9px 10px; text-align:left; font:700 11px 'Oswald',sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); border-bottom:2px solid var(--line-strong); }
+.stf-table td { padding:9px 10px; border-bottom:1px solid color-mix(in srgb, var(--line-strong) 16%, transparent); vertical-align:middle; }
+.stf-table img { width:30px; height:30px; border-radius:7px; vertical-align:middle; }
+.stf-table input[type=number] { width:100px; min-width:0; }
+.stf-cat { display:inline-block; margin-right:5px; padding:2px 8px; border:1px solid #d9483b; border-radius:999px; color:#d9483b; font:700 10px 'Space Mono',monospace; }
+
+/* ---------- узкие экраны ---------- */
+@media (max-width:980px) {
+  .pf-grid { grid-template-columns:repeat(2, minmax(0,1fr)); }
+  .pf-editor .pf-field:nth-child(4) { grid-column:1 / -1; }
+}
+@media (max-width:760px) {
+  .pf-modal-box { padding:20px 16px 24px; }
+  .cs-hero { grid-template-columns:1fr; padding:14px; } .cs-hpic { min-height:130px; }
+  .stf-panels, .stf-rev { grid-template-columns:1fr; }
+  .stf-box { padding:18px 14px 22px; } .stf-card { padding:14px; }
+  .stf-lrow { grid-template-columns:1fr; gap:3px; }
+  .stf-ban { flex-direction:column; align-items:flex-start; }
+  .stf-tabs button { padding:10px 12px; font-size:11px; }
+}
+@media (max-width:640px) {
+  .pf-grid { grid-template-columns:1fr; }
+  .pf-editor { padding:18px 14px 22px; }
+  .sh-grid { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; } .sh-pic { height:96px; } .sh-pic img { width:60px; height:60px; }
+  .cs-grid, .cs-drops { grid-template-columns:1fr; }
+  .cs-tile { width:104px; height:118px; }
+  .pf-tabs button { flex:1; padding:12px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .sh-item, .cs-card, .cs-pic, .pf-modal-box, .cs-result { animation:none !important; transition:none !important; } }
+
+/* ---------- правила сайта в профиле ---------- */
+.pf-rules { border-top:2px solid var(--line-strong); }
+.pf-rules > summary { display:flex; align-items:center; gap:14px; padding:16px 24px; cursor:pointer; list-style:none; user-select:none; transition:background .15s; }
+.pf-rules > summary::-webkit-details-marker { display:none; }
+.pf-rules > summary:hover { background:color-mix(in srgb, var(--ink) 5%, transparent); }
+.pf-rules > summary:focus-visible { outline:2px solid var(--yellow); outline-offset:-3px; }
+.pf-rules > summary::after { content:''; margin-left:auto; width:9px; height:9px; border-right:2px solid var(--ink); border-bottom:2px solid var(--ink); transform:rotate(45deg); transition:transform .2s; }
+.pf-rules[open] > summary::after { transform:rotate(-135deg); }
+.pf-rules-t { display:flex; align-items:center; gap:10px; font:700 13px 'Oswald',sans-serif; letter-spacing:.14em; text-transform:uppercase; }
+.pf-rules-t::before { content:''; width:8px; height:8px; background:var(--yellow); }
+.pf-rules-s { font-size:12px; color:var(--ink-soft); }
+.pf-rules[open] .pf-rules-s { display:none; }
+.pf-rules-body { padding:0 24px 24px; }
+.pf-rules-intro, .pf-rules-foot { margin:0 0 16px; max-width:760px; font-size:13.5px; line-height:1.6; color:var(--ink-soft); }
+.pf-rules-foot { margin:18px 0 0; padding-top:14px; border-top:1px dashed color-mix(in srgb, var(--line-strong) 35%, transparent); font-size:12.5px; }
+.pf-rules-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+.pf-rule { position:relative; padding:16px 18px 16px 22px; border:1px solid color-mix(in srgb, var(--line-strong) 26%, transparent); background:color-mix(in srgb, var(--ink) 4%, transparent); }
+.pf-rule::before { content:''; position:absolute; left:-1px; top:-1px; bottom:-1px; width:4px; background:var(--yellow); }
+.pf-rule h4 { display:flex; align-items:center; gap:10px; margin:0 0 10px; font:800 13px 'Unbounded',sans-serif; text-transform:uppercase; letter-spacing:.02em; }
+.pf-rule h4 .n { display:inline-grid; place-items:center; flex:none; width:24px; height:24px; background:var(--yellow); color:#1E1D18; font:700 12px 'Space Mono',monospace; }
+.pf-rule ul { margin:0; padding:0; list-style:none; display:grid; gap:8px; }
+.pf-rule li { position:relative; padding-left:16px; font-size:13px; line-height:1.55; }
+.pf-rule li::before { content:''; position:absolute; left:0; top:.6em; width:6px; height:6px; background:var(--yellow); }
+.pf-link { padding:0; border:0; background:transparent; color:var(--yellow-deep); font:inherit; font-weight:600; text-decoration:underline; cursor:pointer; }
+@media (max-width:760px) { .pf-rules-grid { grid-template-columns:1fr; } .pf-rules > summary, .pf-rules-body { padding-left:16px; padding-right:16px; } }
+
 </style>
 </head>
 <body>
@@ -1191,7 +1367,6 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
   <symbol id="ic-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8"/><path d="M10 12h4"/></symbol>
   <symbol id="ic-scale" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M7 21h10"/><path d="M5 7h6M13 7h6"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/></symbol>
   <symbol id="ic-crown" viewBox="0 0 24 24"><path d="M4 18h16"/><path d="M4 18l-1-9 5 4 4-6 4 6 5-4-1 9z"/></symbol>
-  <symbol id="ic-grid" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16M9 4v16M15 4v16"/></symbol>
   <symbol id="ic-document" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
   <symbol id="ic-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 9h18"/><path d="M8 3v4M16 3v4"/></symbol>
   <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
@@ -1199,7 +1374,6 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
   <symbol id="ic-megaphone" viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6l-6 4z"/><path d="M14 9a4 4 0 0 1 0 6"/></symbol>
   <symbol id="ic-chat" viewBox="0 0 24 24"><path d="M4 5h16v10H8l-4 4z"/></symbol>
   <symbol id="ic-inbox" viewBox="0 0 24 24"><path d="M3 12h5l2 3h4l2-3h5"/><path d="M5 5h14l2 7v7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-7z"/></symbol>
-  <symbol id="ic-dots" viewBox="0 0 24 24"><circle cx="6" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18" cy="12" r="1.4"/></symbol>
   <symbol id="ic-forum" viewBox="0 0 24 24"><rect x="3" y="4" width="12" height="8" rx="2"/><rect x="9" y="12" width="12" height="8" rx="2"/></symbol>
   <symbol id="ic-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v4"/><path d="M8 21h8"/></symbol>
   <symbol id="ic-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.5 5.5l13 13"/></symbol>
@@ -1207,19 +1381,10 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
   <symbol id="ic-gavel" viewBox="0 0 24 24"><path d="M3 21h7"/><path d="M9 15l6-6"/><path d="M13 8l3-3 4 4-3 3z"/><path d="M11 13l2 2"/></symbol>
   <symbol id="ic-clipboard" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="1"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M9 11h6M9 15h6"/></symbol>
   <symbol id="ic-scroll" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="8" rx="1"/><circle cx="5" cy="8" r="2"/><circle cx="19" cy="16" r="2"/></symbol>
-  <symbol id="ic-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></symbol>
   <symbol id="ic-brush" viewBox="0 0 24 24"><path d="M18 3l3 3-9 9-4 1 1-4z"/><path d="M8 16l-4 4"/></symbol>
   <symbol id="ic-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13l-2 8 5-3 5 3-2-8"/></symbol>
-  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
   <symbol id="ic-box" viewBox="0 0 24 24"><path d="M3 8l9-5 9 5-9 5-9-5z"/><path d="M3 8v9l9 5 9-5V8"/><path d="M12 13v9"/></symbol>
-  <symbol id="ic-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></symbol>
-  <symbol id="ic-tree" viewBox="0 0 24 24"><path d="M12 3l4 6h-2.5l3.5 5h-3l3 5H6l3-5H6l3.5-5H8z"/><path d="M12 19v3"/></symbol>
-  <symbol id="ic-axe" viewBox="0 0 24 24"><path d="M5 19l9-9"/><path d="M14 10l3-3a3 3 0 0 1 4 4l-3 3z"/></symbol>
-  <symbol id="ic-skull" viewBox="0 0 24 24"><circle cx="12" cy="10" r="7"/><path d="M8 17v2M16 17v2"/><path d="M9 10h.01M15 10h.01"/><path d="M10 14h4"/></symbol>
-  <symbol id="ic-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></symbol>
-  <symbol id="ic-hat" viewBox="0 0 24 24"><path d="M5 17h14"/><path d="M7 17c0-5 2-9 5-9s5 4 5 9"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol>
   <symbol id="ic-burst" viewBox="0 0 24 24"><path d="M12 2l2 6 6-3-3 6 6 2-6 2 3 6-6-3-2 6-2-6-6 3 3-6-6-2 6-2-3-6 6 3z"/></symbol>
-  <symbol id="ic-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12v9"/><path d="M12 12l8-4.5"/><path d="M12 12L4 7.5"/></symbol>
   <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/></symbol>
   <symbol id="ic-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></symbol>
   <symbol id="ic-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></symbol>
@@ -1228,7 +1393,6 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
   <symbol id="ic-more" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="19" r="1.5"/></symbol>
   <symbol id="ic-shuffle" viewBox="0 0 24 24"><path d="M18 4l4 4-4 4"/><path d="M3 8h13a4 4 0 0 1 4 4"/><path d="M18 20l4-4-4-4"/><path d="M3 16h13a4 4 0 0 0 4-4"/></symbol>
   <symbol id="ic-save" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v5h8V3"/><path d="M7 13h10v8H7z"/></symbol>
-  <symbol id="ic-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M5 6l1 14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-14"/><path d="M10 11v5M14 11v5"/></symbol>
   <symbol id="ic-youtube" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></symbol>
 </svg>
 
@@ -1612,6 +1776,7 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
           </div>
           <div class="pf-actions">
             <button class="btn-outline" id="pfCopy" type="button">Скопировать ссылку</button>
+          <button class="btn-outline" id="pfRep" type="button" hidden>Пожаловаться</button>
             <button class="btn-outline" id="pfEdit" type="button" hidden>Редактировать</button>
             <button class="btn-outline" id="pfMod" type="button" hidden></button>
             <button class="btn-outline" id="pfAdm" type="button" hidden>В админ-панель</button>
@@ -1621,12 +1786,12 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
         <div class="pf-cols" id="pfCols">
           <div class="pf-col"><h3>Роли</h3><div class="pf-roles" id="pfRoles"></div></div>
           <div class="pf-col"><h3>Описание</h3><p class="pf-desc" id="pfDesc"></p></div>
-          <div class="pf-col"><h3>Бейджи</h3><div class="pf-badges" id="pfBadges"></div><div class="pf-bd-hint" id="pfBadgesHint" hidden>Бейдж из магазина нажатием надевается у аватара. Бейдж должности (президент, разработчик) стоит у ника вместо значка модератора, его можно скрыть, значок модератора скрыть нельзя.</div></div>
+          <div class="pf-col"><h3>Бейджи</h3><div class="pf-badges" id="pfBadges"></div><div class="pf-bd-hint" id="pfBadgesHint" hidden>Чтобы сменить/снять бейдж, нажмите на него</div></div>
         </div>
 
         <div class="pf-editor" id="pfEditor" hidden>
           <h3>Настройки профиля</h3>
-          <p class="pf-hint">Градиенты, описание и размытие видны сразу, но сохраняются кнопкой «Сохранить». Картинки загружаются сразу после выбора файла (JPEG, PNG или WebP, до 5 МБ; они сжимаются автоматически).</p>
+          <p class="pf-hint">Градиенты, описание и размытие видны сразу, но сохраняются кнопкой «Сохранить». Картинки загружаются сразу после выбора файла. Перед загрузкой прочитайте <button type="button" class="pf-link" id="pfRulesLink">правила сайта</button>.</p>
           <div class="pf-grid">
             <div class="pf-field">
               <span class="pf-lbl">Баннер</span>
@@ -1639,8 +1804,9 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
                 <input type="color" id="pfBnC1" aria-label="Цвет 1"><input type="color" id="pfBnC2" aria-label="Цвет 2">
                 <input type="range" id="pfBnA" min="0" max="360" step="5" aria-label="Угол"><output id="pfBnAo"></output>
               </div>
-              <div class="pf-upl"><button class="btn-outline" type="button" id="pfUpBanner">Поставить баннер</button><button class="btn-outline" type="button" id="pfRmBanner" hidden>Убрать</button></div>
+              <div class="pf-upl"><button class="btn-outline" type="button" id="pfUpBanner">Поставить баннер</button><button class="btn-outline" type="button" id="pfRmBanner" hidden>Убрать</button><span class="pf-upl-hint">JPEG, PNG или WebP до 5 МБ. Картинку сожмём сами</span></div>
               <input type="file" id="pfFileBanner" accept="image/png,image/jpeg,image/webp" hidden>
+            <div class="pf-upmsg" id="pfUpMsgBanner" role="status" aria-live="polite"></div>
             </div>
             <div class="pf-field">
               <span class="pf-lbl">Фон страницы</span>
@@ -1654,8 +1820,9 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
                 <input type="range" id="pfBgA" min="0" max="360" step="5" aria-label="Угол"><output id="pfBgAo"></output>
               </div>
               <div class="pf-grad"><span>Размытие</span><input type="range" id="pfBlur" min="0" max="30" step="1" aria-label="Размытие фона"><output id="pfBlurO"></output></div>
-              <div class="pf-upl"><button class="btn-outline" type="button" id="pfUpBg">Поставить фон</button><button class="btn-outline" type="button" id="pfRmBg" hidden>Убрать</button></div>
+              <div class="pf-upl"><button class="btn-outline" type="button" id="pfUpBg">Поставить фон</button><button class="btn-outline" type="button" id="pfRmBg" hidden>Убрать</button><span class="pf-upl-hint">JPEG, PNG или WebP до 5 МБ. Картинку сожмём сами</span></div>
               <input type="file" id="pfFileBg" accept="image/png,image/jpeg,image/webp" hidden>
+            <div class="pf-upmsg" id="pfUpMsgBg" role="status" aria-live="polite"></div>
             </div>
               <div class="pf-field">
               <span class="pf-lbl">Оформление профиля</span>
@@ -1672,19 +1839,24 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
               <span class="pf-lbl">Описание</span>
               <textarea class="input-text" id="pfDescIn" maxlength="300" placeholder="Расскажите о себе (до 300 символов)"></textarea>
               <div class="pf-count" id="pfDescCnt"></div>
+            <div class="pf-upmsg err" id="pfDescErr" role="alert" hidden></div>
             </div>
             <div class="pf-field">
               <span class="pf-lbl">Приватность</span>
-              <label class="pf-check"><input type="checkbox" id="pfHidden"> Скрыть профиль от других игроков</label>
+              <label class="pf-check"><input type="checkbox" id="pfHidden"> Скрыть профиль от других пользователей</label>
               <label class="pf-check" style="margin-top:8px;"><input type="checkbox" id="pfHideBal"> Не показывать мой баланс другим</label>
             </div>
           </div>
-          <div class="pf-row">
+          <div class="pf-row pf-actionbar">
             <button class="btn-outline" id="pfSave" type="button">Сохранить</button>
             <button class="btn-outline" id="pfCancel" type="button">Закрыть</button>
             <span class="pf-status" id="pfStatus"></span>
           </div>
         </div>
+        <details class="pf-rules" id="pfRules">
+          <summary><span class="pf-rules-t">Правила сайта</span><span class="pf-rules-s">нажмите, чтобы прочитать</span></summary>
+          <div class="pf-rules-body" id="pfRulesBody">Загрузка…</div>
+        </details>
       </article>
 
     </div>
@@ -1698,14 +1870,15 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
         <div class="stf-state" id="stfState">Проверка доступа…</div>
         <div id="stfMain" hidden>
           <div class="stf-tabs" id="stfTabs">
-            <button type="button" data-tab="users" class="on">Игроки</button>
+            <button type="button" data-tab="users" class="on">Пользователи</button>
             <button type="button" data-tab="bans">Баны</button>
             <button type="button" data-tab="badges">Бейджи</button>
             <button type="button" data-tab="review" id="stfRevTab">Проверка</button>
+            <button type="button" data-tab="reports" id="stfRepTab">Жалобы</button>
             <button type="button" data-tab="logs">Логи</button>
           </div>
           <div id="stfUsers">
-            <div class="stf-row"><input class="input-text grow" id="stfId" placeholder="Discord ID игрока (17–19 цифр)" inputmode="numeric" maxlength="25" autocomplete="off"><button class="btn-outline" id="stfFind" type="button">Найти</button></div>
+            <div class="stf-row"><input class="input-text grow" id="stfId" placeholder="Discord ID пользователя (17–19 цифр)" inputmode="numeric" maxlength="25" autocomplete="off"><button class="btn-outline" id="stfFind" type="button">Найти</button></div>
             <div id="stfUser"></div>
             <div class="stf-sec" style="margin-top:18px;"><b>Все пользователи сайта</b>
               <div class="stf-row"><input class="input-text grow" id="stfFilter" placeholder="Фильтр по нику или ID среди загруженных"></div>
@@ -1715,6 +1888,7 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
           <div id="stfBans" hidden></div>
           <div id="stfBadges" hidden></div>
           <div id="stfReview" hidden></div>
+          <div id="stfReports" hidden></div>
           <div id="stfLogs" hidden></div>
         </div>
       </div>
@@ -1733,7 +1907,7 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
             <button type="button" role="tab" id="pfTabCases" aria-selected="false" aria-controls="pfPaneCases">Кейсы</button>
           </div>
           <div id="pfPaneBadges" role="tabpanel" aria-labelledby="pfTabBadges">
-            <p class="pf-hint">Бейджи покупаются за промкоины. Цена списывается только с «рук», деньги в банке не используются. Купленный бейдж остаётся навсегда.</p>
+            <p class="pf-hint">Бейджи покупаются за промкоины и остаются у вас навсегда.</p>
             <div id="pfShopBody"></div>
           </div>
           <div id="pfPaneCases" role="tabpanel" aria-labelledby="pfTabCases" hidden>
@@ -1741,6 +1915,19 @@ button.pf-bd { cursor:pointer; } button.pf-bd:hover { border-color:var(--yellow)
           </div>
         </div>
       </div>
+
+<!-- ЖАЛОБА НА ПРОФИЛЬ -->
+<div class="pf-modal" id="pfReport" hidden role="dialog" aria-modal="true" aria-label="Жалоба на профиль">
+  <div class="pf-modal-box">
+    <button class="pf-modal-x" id="pfReportX" type="button" aria-label="Закрыть">✕</button>
+    <h3>Пожаловаться на профиль</h3>
+    <p class="pf-hint" id="pfRepWho"></p>
+    <div class="pf-field"><label class="pf-lbl" for="pfRepReason">Причина</label><select class="input-text" id="pfRepReason"></select></div>
+    <div class="pf-field"><label class="pf-lbl" for="pfRepText">Пояснение (необязательно)</label><textarea class="input-text" id="pfRepText" maxlength="160" placeholder="Что именно не так (до 160 символов)"></textarea></div>
+    <p class="pf-hint">Жалобу рассматривают модераторы. Если её не рассмотрят за 2 дня, она будет отклонена автоматически.</p>
+    <div class="pf-row"><button class="btn-outline" id="pfRepSend" type="button">Отправить</button><button class="btn-outline" id="pfRepCancel" type="button">Отмена</button><span class="pf-status" id="pfRepMsg"></span></div>
+  </div>
+</div>
 
 <canvas id="sparkCanvas"></canvas>
 <div class="toast-stack" id="toastStack"></div>
@@ -2810,7 +2997,6 @@ document.getElementById('saveCustomBtn').addEventListener('click',()=>{
    фигуры фона — фиксированные байтовые поля. Гораздо короче старого JSON-формата.
    ISR1- (только цвета, старейший формат) по-прежнему читается при импорте для обратной совместимости. */
 function clampByte(v){ return Math.max(0, Math.min(255, Math.round(v))); }
-function pushU16(arr, v){ const x = Math.max(0, Math.min(65535, Math.round(v))); arr.push((x>>8)&0xFF, x&0xFF); }
 function readU16(buf, i){ return (buf[i]<<8) | buf[i+1]; }
 
 function bytesToBase64Url(bytes){
@@ -3597,7 +3783,7 @@ function tickClock(){
   if(!shiftEl) return;
   const n=new Date();
   const shiftText = t('clock.shift');
-  shiftEl.textContent = shiftText + ' · ' + 
+  shiftEl.textContent = shiftText + ' · ' +
     String(n.getHours()).padStart(2,'0')+':'+
     String(n.getMinutes()).padStart(2,'0')+':'+
     String(n.getSeconds()).padStart(2,'0');
@@ -3631,10 +3817,10 @@ function loadDiscordLive(){
   if(!DISCORD_GUILD_ID){ text.textContent=t('console.notConfigured'); return; }
   fetch('https://discord.com/api/guilds/'+DISCORD_GUILD_ID+'/widget.json')
     .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-    .then(d=>{ 
+    .then(d=>{
       const onlineText = t('discord.online').replace('{n}', d.presence_count);
       text.textContent = onlineText;
-      dot.classList.add('on'); 
+      dot.classList.add('on');
     })
     .catch(()=>{ text.textContent=t('discord.error'); dot.classList.remove('on'); });
 }
@@ -3793,7 +3979,7 @@ function loadUpdates(){
   const aList=document.getElementById('announceList');
   uList.innerHTML='<div class="update-state">'+t('loading.updates')+'</div>';
   if(aList) aList.innerHTML='<div class="update-state">'+t('loading.announce')+'</div>';
-  fetch('/json/updatesFILE',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(items=>{
+  fetch('https://isr.c6t.ru/json/updatesFILE',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(items=>{
     sSetJSON('isr-last-updates-items', items);
     renderUpdates(items);
     renderAnnouncements(items);
@@ -4004,7 +4190,7 @@ function runCommand(raw){
     else if(arg==='clear'){ bgfxShapes=[]; bgfxSelectedId=null; bgfxPersist(); bgfxRenderLive(); cPrint('фон-фигуры очищены','ok'); }
     else cPrint('использование: bg <on|off|clear>','err');
   }
-  else if(cmd==='ping'){ cPrint('измерение задержки...','sys'); const t0=performance.now(); fetch('/json/updatesFILE',{cache:'no-store'}).then(()=>cPrint('pong · '+Math.round(performance.now()-t0)+'мс','ok')).catch(()=>cPrint('нет соединения','err')); }
+  else if(cmd==='ping'){ cPrint('измерение задержки...','sys'); const t0=performance.now(); fetch('https://isr.c6t.ru/json/updatesFILE',{cache:'no-store'}).then(()=>cPrint('pong · '+Math.round(performance.now()-t0)+'мс','ok')).catch(()=>cPrint('нет соединения','err')); }
   else if(cmd==='404'){ cPrint('открываю страницу 404...','ok'); window.location.href='404.html'; }
   else if(cmd==='exit'||cmd==='quit'){ closeConsole(); }
   else { cPrint(t('console.unknown')+cmd+t('console.unknownHint'),'err'); }
@@ -4081,7 +4267,7 @@ window.__pfLeave = id => { if(id !== 'profile'){ document.getElementById('pfBg')
 const PF_HASH_RE = /^[a-zA-Z0-9_]{1,64}$/;
 const PF_COLOR_RE = /^#[0-9a-fA-F]{6}$/;
 const PF_ID_RE = /^\d{5,25}$/;
-const PF_CATS = { sexual:'18+ / порнография', minors:'сексуализация несовершеннолетних', nazi:'нацистская символика', extremism:'экстремизм / терроризм', hate:'ненависть / дискриминация', gore:'жестокость / шок-контент', self_harm:'самоповреждение', illegal:'незаконный контент', other:'запрещённый контент' };
+const PF_CATS = { ads:'реклама, ссылки или контакты', sexual:'18+ / порнография', minors:'сексуализация несовершеннолетних', nazi:'нацистская символика', extremism:'экстремизм / терроризм', hate:'ненависть / дискриминация', gore:'жестокость / шок-контент', self_harm:'самоповреждение', illegal:'незаконный контент', other:'запрещённый контент' };
 const pfCatText = arr => (arr || []).map(c => PF_CATS[c] || null).filter(Boolean).join(', ');
 const PF_RARITY = { common:['Обычный',''], rare:['Редкий','pf-r-rare'], epic:['Эпический','pf-r-epic'], legendary:['Легендарный','pf-r-legendary'] };
 const PF_NAMES = { copper:'Медный', silver:'Серебряный', crown:'Золотая корона', crystal:'Легендарный кристалл', veteran:'Ветеран ИСР', mechanic:'Механик', legend:'Легенда сервера', danger:'Опасный тип' };
@@ -4136,6 +4322,7 @@ function pfApi(path, opts){
   opts.headers = Object.assign({ Authorization:'Bearer '+t }, opts.headers || {});
   return fetch(ISRGate.workerUrl + path, opts);
 }
+const pfDt = ts => new Date(ts).toLocaleString('ru-RU', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' });
 const pfJson = r => r.json().catch(() => ({}));
 const pfSend = (method, path, body) => pfApi(path, { method, headers:{'Content-Type':'application/json'}, body: body===undefined ? undefined : JSON.stringify(body) });
 
@@ -4157,7 +4344,7 @@ function pfState(msg, login){
   const st = pfEl('pfState'); st.hidden = false; st.textContent = msg;
   if(login && window.ISRGate && ISRGate.configured){
     st.appendChild(document.createElement('br'));
-    const a = pfMk('a','btn-outline','Войти через Discord'); a.href = ISRGate.loginUrl(); a.style.cssText = 'display:inline-block;margin-top:12px;';
+    const a = ISRGate.dcButton('Войти через Discord', ISRGate.loginUrl()); a.style.marginTop = '16px';       // кнопка в стиле Discord
     a.addEventListener('click', () => { try{ if(/^#u\/[\w-]+$/.test(location.hash)) sessionStorage.setItem('isr-after', location.hash); }catch(e){} });
     st.appendChild(a);
   }
@@ -4226,7 +4413,7 @@ function pfRenderBalance(d){
     el.appendChild(pfMk('small', null, 'на руках '+pfNum(b.cash)+' · в банке '+pfNum(b.bank)));
   } else {
     el.classList.add('off');
-    el.textContent = d.balanceHidden ? 'Баланс скрыт игроком' : 'Баланс недоступен';
+    el.textContent = d.balanceHidden ? 'Баланс скрыт пользователем' : 'Баланс недоступен';
   }
 }
 function pfRenderRoles(d){
@@ -4286,7 +4473,7 @@ async function pfEquip(id){
 function pfRender(d){
   pfEl('pfState').hidden = true;
   pfEl('pfCard').hidden = false;
-  const nm = pfEl('pfName'); nm.textContent = d.name || 'Игрок';
+  const nm = pfEl('pfName'); nm.textContent = d.name || 'Пользователь';
   const rb = (d.rankBadges || []).filter(id => pfBadgeSrc(id));
   if(rb.length){                                                      // президент и/или разработчик вместо значка модератора (при двух ролях стоят оба)
     rb.forEach(id => { const w = pfMk('span','pf-staff pf-rank'); w.title = pfBadgeName(id);
@@ -4299,10 +4486,14 @@ function pfRender(d){
   pfEl('pfEdit').hidden = !d.own;
   pfEl('pfShopBtn').hidden = !d.own;
   const note = pfEl('pfNote'), notes = [];
-  if(d.own && d.hidden) notes.push('Ваш профиль скрыт от других игроков.');
+  if(d.own && d.hidden) notes.push('Ваш профиль скрыт от других пользователей.');
   if(d.own && d.imgState && (d.imgState.banner==='pending' || d.imgState.bg==='pending')) notes.push('Ваш '+[d.imgState.banner==='pending' ? 'баннер' : null, d.imgState.bg==='pending' ? 'фон' : null].filter(Boolean).join(' и ')+' на проверке у модераторов: пока его видите только вы.');
-  if(d.modHidden) notes.push(d.own ? 'Профиль скрыт модератором.' : 'Профиль скрыт (вы видите его как модератор).');
-  note.hidden = !notes.length; note.textContent = notes.join(' ');
+  if(d.ban && d.ban.kind==='profile') notes.push((d.own ? 'Вам запрещено менять профиль, он скрыт от других пользователей.' : 'На профиль наложен бан: он скрыт от других пользователей.')
+    +(d.ban.reason ? ' Причина: '+d.ban.reason+'.' : ' Причина не указана.')+(d.ban.until ? ' Действует до '+pfDt(d.ban.until)+'.' : ' Срок: бессрочно.'));
+  if(d.modHidden) notes.push((d.own ? 'Профиль скрыт модератором.' : 'Профиль скрыт (вы видите его как модератор).')+(d.modHiddenReason ? ' Причина: '+d.modHiddenReason+'.' : ' Причина не указана.'));
+  if(d.own && d.imgNote) [['banner','баннер'],['bg','фон']].forEach(([k, n]) => { if(d.imgNote[k] && d.imgNote[k].r) notes.push('Ваш '+n+' не принят. '+d.imgNote[k].r); });
+  note.hidden = !notes.length; note.textContent = notes.join('\n');
+  pfEl('pfRep').hidden = d.own || !(window.ISR_USER && window.ISR_USER.id);
   const mod = pfEl('pfMod'); mod.hidden = !(d.canModerate && !d.own);
   mod.textContent = d.modHidden ? 'Вернуть профиль' : 'Скрыть профиль (мод.)';
   pfEl('pfAdm').hidden = !(d.canModerate && !d.own);
@@ -4344,39 +4535,39 @@ async function pfLoadShop(){
     PF.shopData = await r.json(); pfRenderShop();
   } catch(e){ body.textContent = 'Не удалось загрузить магазин.'; }
 }
+/* баланс и «монета» в магазине */
+function shBalance(cash){
+  const el = pfMk('div','sh-bal'); const l = pfMk('div','sh-bal-l'); l.appendChild(pfMk('span',null,'Ваш баланс на руках')); l.appendChild(pfMk('small',null,'Цена списывается только с «рук», банк не используется.')); el.appendChild(l);
+  const v = pfMk('b','sh-bal-v'); v.appendChild(pfMk('span','sh-coin')); v.appendChild(document.createTextNode(pfNum(cash)+' '+pfCoins(cash))); el.appendChild(v); return el;
+}
+const shPrice = (price, low, need) => { const pr = pfMk('div','sh-price'+(low ? ' low' : '')); pr.appendChild(pfMk('span','sh-coin')); pr.appendChild(pfMk('b',null,pfNum(price))); if(low && need > 0) pr.appendChild(pfMk('small',null,'не хватает '+pfNum(need))); return pr; };
 function pfRenderShop(){
   const body = pfEl('pfShopBody'), sd = PF.shopData; body.textContent = '';
   if(PF.shop){ const bx = pfEl('pfShop').querySelector('.pf-modal-box'); if(bx && !bx.contains(document.activeElement)) bx.focus(); }   // после перерисовки фокус не должен пропадать
   if(!sd) return;
   const owned = new Set(sd.owned || []), cash = sd.balance && Number.isFinite(sd.balance.cash) ? sd.balance.cash : null;
-  if(cash!=null) body.appendChild(pfMk('div','pf-hint','У вас на руках: '+pfNum(cash)+' '+pfCoins(cash)+'. Деньги в банке для покупок не используются.'));
-  const groups = [['rarity','🏆 1. Бейджи по редкости'],['isr','⚒️ 2. Бейджи специально для ИСР']];
+  if(cash!=null) body.appendChild(shBalance(cash));
+  const groups = [['rarity','Бейджи по редкости'],['isr','Бейджи для ИСР']];
   groups.forEach(([g, title]) => {
     const items = (sd.catalog || []).filter(b => b.group===g && PF_NAMES[b.id]);
     if(!items.length) return;
-    body.appendChild(pfMk('div','pf-shop-group',title));
-    const grid = pfMk('div','pf-shop-grid');
+    const gh = pfMk('div','sh-group'); gh.appendChild(pfMk('span',null,title)); gh.appendChild(pfMk('b',null,String(items.length))); body.appendChild(gh);
+    const grid = pfMk('div','sh-grid');
     items.forEach(it => {
-      const card = pfMk('div','pf-item');
-      const pic = pfMk('div','pic'); const im = new Image(); im.alt = ''; im.src = pfBadgeSrc(it.id); pic.appendChild(im); card.appendChild(pic);
-      const info = pfMk('div','info');
-      const nm = pfMk('div','nm'); nm.appendChild(pfMk('span',null,PF_NAMES[it.id]));
-      const ra = PF_RARITY[it.rarity]; if(ra) nm.appendChild(pfMk('span','pf-tag '+ra[1], ra[0]));
-      info.appendChild(nm);
-      const low = cash!=null && cash < it.price && !owned.has(it.id);
-      info.appendChild(pfMk('div','pr'+(low?' low':''),'Цена: '+pfNum(it.price)+' '+pfCoins(it.price)+(low?' · не хватает '+pfNum(it.price-cash):'')));
-      info.appendChild(pfMk('div','ds',String(it.desc||'').slice(0,120)));
-      const row = pfMk('div','row');
-      if(owned.has(it.id)){
-        const eq = PF.data && PF.data.badgeEq===it.id;
-        const b = pfMk('button','btn-outline', eq ? 'Снять' : 'Надеть'); b.type='button'; b.addEventListener('click', () => pfEquip(eq ? null : it.id).then(pfLoadShop));
-        row.appendChild(b); row.appendChild(pfMk('span','pf-tag','Куплено'));
-      } else {
-        const b = pfMk('button','btn-outline', it.enabled===false ? 'Недоступен' : 'Купить'); b.type='button'; b.disabled = it.enabled===false;
-        b.addEventListener('click', () => pfBuy(it, b));
-        row.appendChild(b);
-      }
-      info.appendChild(row); card.appendChild(info); grid.appendChild(card);
+      const have = owned.has(it.id), eq = !!(PF.data && PF.data.badgeEq===it.id), ra = PF_RARITY[it.rarity];
+      const card = pfMk('div','sh-item'+(it.rarity ? ' r-'+it.rarity : '')+(have ? ' have' : ''));
+      const pic = pfMk('div','sh-pic'); const im = new Image(); im.alt = ''; im.src = pfBadgeSrc(it.id); pic.appendChild(im);
+      if(have) pic.appendChild(pfMk('span','sh-own', eq ? 'Надет' : 'Куплено'));
+      card.appendChild(pic);
+      const info = pfMk('div','sh-info'), nm = pfMk('div','sh-name'); nm.appendChild(pfMk('span',null,PF_NAMES[it.id]));
+      if(ra) nm.appendChild(pfMk('span','pf-tag '+ra[1], ra[0]));
+      info.appendChild(nm); info.appendChild(pfMk('div','sh-desc',String(it.desc||'').slice(0,120))); card.appendChild(info);
+      const foot = pfMk('div','sh-foot'), low = cash!=null && cash < it.price && !have;
+      if(!have) foot.appendChild(shPrice(it.price, low, cash!=null ? it.price - cash : 0));
+      let b;
+      if(have){ b = pfMk('button','btn-outline sh-btn'+(eq ? '' : ' primary'), eq ? 'Снять' : 'Надеть'); b.addEventListener('click', () => pfEquip(eq ? null : it.id).then(pfLoadShop)); }
+      else { b = pfMk('button','btn-outline sh-btn primary', it.enabled===false ? 'Недоступен' : 'Купить'); b.disabled = it.enabled===false; b.addEventListener('click', () => pfBuy(it, b)); }
+      b.type = 'button'; foot.appendChild(b); card.appendChild(foot); grid.appendChild(card);
     });
     body.appendChild(grid);
   });
@@ -4406,13 +4597,15 @@ async function pfLoadCases(){
 const CS_ERR = { not_enough:'Не хватает промкоинов на руках (из банка не списываем)', busy:'Открытие уже идёт, подождите секунду', no_economy:'Экономика пока не подключена', economy_error:'Не удалось связаться с экономикой, деньги не списаны', prize_failed:'Не удалось выдать приз, деньги возвращены', case_unavailable:'Этот кейс сейчас недоступен', no_case:'Кейс не найден', profile_blocked:'Вам запрещено пользоваться профилем', no_profile:'Профиль ещё не создан' };
 const csCash = () => { const b = PF.cases && PF.cases.balance; return b && Number.isFinite(b.cash) ? b.cash : null; };
 
+const CS_TIER_RU = { common:'Обычный', rare:'Редкий', epic:'Эпический', legendary:'Легендарный' };
+function csIcon(d){                                              // значок приза: бейдж-картинка, роль или деньги
+  if(d.type==='badge' && pfBadgeSrc(d.badge)){ const im = new Image(); im.alt = ''; im.src = pfBadgeSrc(d.badge); im.className = 'cs-bimg'; return im; }
+  if(d.type==='role'){ const w = pfMk('div','cs-ic','🎭'); const dot = pfMk('span','cs-dot'); if(d.color && PF_COLOR_RE.test(d.color)) dot.style.background = d.color; w.appendChild(dot); return w; }
+  return pfMk('div','cs-ic','💰');
+}
 function csTile(d){
   const t = pfMk('div','cs-tile'+(d.tier && d.tier!=='common' ? ' t-'+d.tier : ''));
-  if(d.type==='badge' && pfBadgeSrc(d.badge)){ const im = new Image(); im.alt = ''; im.src = pfBadgeSrc(d.badge); t.appendChild(im); }
-  else if(d.type==='role'){ const dot = pfMk('span','cs-dot'); if(d.color && PF_COLOR_RE.test(d.color)) dot.style.background = d.color; t.appendChild(pfMk('div','cs-ic','🎭')); t.appendChild(dot); }
-  else t.appendChild(pfMk('div','cs-ic','💰'));
-  t.appendChild(pfMk('div','cs-lb', d.label));
-  return t;
+  t.appendChild(csIcon(d)); t.appendChild(pfMk('div','cs-lb', d.label)); return t;
 }
 /* картинка кейса (img/cases/…); нет файла или путь не указан: показываем emoji */
 function csPic(c, cls){
@@ -4429,20 +4622,22 @@ function pfRenderCases(){
   const body = pfEl('pfCasesBody'), cd = PF.cases; body.textContent = '';
   if(!cd) return;
   const cash = csCash();
-  body.appendChild(pfMk('p','pf-hint','Кейс открывается за промкоины. Цена списывается только с «рук», банк не используется. Приз выбирается на сервере, шансы показаны честно.'
-    + (cash!=null ? ' У вас на руках: '+pfNum(cash)+' '+pfCoins(cash)+'.' : '')));
+  if(cash!=null) body.appendChild(shBalance(cash));
   const cs = (cd.cases || []).find(c => c.id===PF.caseView);
   if(!cs){ PF.caseView = null; return csRenderList(body, cd); }
   csRenderCase(body, cs);
 }
 function csRenderList(body, cd){
   if(!(cd.cases||[]).length){ body.appendChild(pfMk('p','pf-empty','Кейсов пока нет.')); return; }
-  const grid = pfMk('div','cs-grid');
+  body.appendChild(pfMk('p','pf-hint','Приз выбирает сервер, шансы показаны честно. Выберите кейс.'));
+  const cash = csCash(), grid = pfMk('div','cs-grid');
   cd.cases.forEach(c => {
     const b = pfMk('button','cs-card'); b.type = 'button';
-    b.appendChild(csPic(c,'cs-pic')); b.appendChild(pfMk('div','nm',c.name));
-    b.appendChild(pfMk('div','pr','Цена: '+pfNum(c.price)+' '+pfCoins(c.price)));
-    if(c.desc) b.appendChild(pfMk('div','ds',c.desc));
+    const pw = pfMk('div','cs-picwrap'); pw.appendChild(csPic(c,'cs-pic')); b.appendChild(pw);
+    const bd = pfMk('div','cs-body'); bd.appendChild(pfMk('div','nm',c.name)); if(c.desc) bd.appendChild(pfMk('div','ds',c.desc));
+    const money = (c.drops||[]).filter(d => d.type==='money' && d.amount).map(d => d.amount);
+    if(money.length) bd.appendChild(pfMk('div','cs-range','Призы: '+pfNum(Math.min(...money))+' – '+pfNum(Math.max(...money))));
+    const ft = pfMk('div','cs-foot'); ft.appendChild(shPrice(c.price, cash!=null && cash < c.price, cash!=null ? c.price - cash : 0)); ft.appendChild(pfMk('span','cs-open','Открыть ›')); bd.appendChild(ft); b.appendChild(bd);
     b.addEventListener('click', () => { PF.caseView = c.id; pfRenderCases(); });
     grid.appendChild(b);
   });
@@ -4452,28 +4647,36 @@ function csRenderList(body, cd){
 function csRenderRecent(body, cd){
   const old = body.querySelector('.cs-recent'); if(old) old.remove();
   if(!(cd.recent||[]).length) return;
-  const box = pfMk('div','cs-recent'); box.appendChild(pfMk('b',null,'Недавние редкие выпадения'));
-  const ul = pfMk('ul'); cd.recent.forEach(r => ul.appendChild(pfMk('li',null,(r.n||'Игрок')+' получил(а): '+r.l+' ('+r.c+')')));
+  const box = pfMk('div','cs-recent'); box.appendChild(pfMk('div','sh-group','Недавние редкие выпадения'));
+  const ul = pfMk('ul'); cd.recent.forEach(r => { const li = pfMk('li'); li.appendChild(pfMk('b',null,r.n || 'Пользователь')); li.appendChild(document.createTextNode(' получил(а) ')); li.appendChild(pfMk('span','cs-rl',r.l)); li.appendChild(pfMk('small',null,r.c)); ul.appendChild(li); });
   box.appendChild(ul); body.appendChild(box);
 }
 function csRenderCase(body, cs){
   const back = pfMk('button','btn-outline cs-back','← Все кейсы'); back.type = 'button';
   back.addEventListener('click', () => { PF.caseView = null; pfRenderCases(); });
   body.appendChild(back);
-  const ttl = pfMk('div','cs-title'); ttl.appendChild(csPic(cs,'cs-ticon')); ttl.appendChild(pfMk('span',null,cs.name)); body.appendChild(ttl);
-  if(cs.desc) body.appendChild(pfMk('div','pf-hint',cs.desc));
   const drops = cs.drops || [];
-  const roll = pfMk('div','cs-roll'), strip = pfMk('div','cs-strip'); roll.appendChild(strip); body.appendChild(roll);
-  const head = Array.from({length:8}, () => csRandDrop(drops)); head.forEach(d => strip.appendChild(csTile(d)));
-  const act = pfMk('div','cs-act'), open = pfMk('button','btn-outline'), skip = pfMk('button','btn-outline','Пропустить');
+  // герой: картинка, название, цена и главная кнопка
+  const hero = pfMk('div','cs-hero'), hp = pfMk('div','cs-hpic'); hp.appendChild(csPic(cs,'cs-ticon')); hero.appendChild(hp);
+  const hi = pfMk('div','cs-hinfo'); hi.appendChild(pfMk('h3','cs-title',cs.name)); if(cs.desc) hi.appendChild(pfMk('p','cs-desc',cs.desc));
+  const act = pfMk('div','cs-act'), open = pfMk('button','btn-outline sh-btn primary big'), skip = pfMk('button','btn-outline sh-btn','Пропустить');
   open.type = 'button'; skip.type = 'button'; skip.hidden = true;
   const refreshOpen = () => { const c = csCash(), low = c!=null && c < cs.price; open.disabled = low || PF.csBusy;
     open.textContent = low ? 'Не хватает '+pfNum(cs.price - c) : 'Открыть за '+pfNum(cs.price); };
-  refreshOpen(); act.appendChild(open); act.appendChild(skip); body.appendChild(act);
+  refreshOpen(); act.appendChild(open); act.appendChild(skip); hi.appendChild(act); hero.appendChild(hi); body.appendChild(hero);
+  // рулетка
+  const roll = pfMk('div','cs-roll'), strip = pfMk('div','cs-strip'); roll.appendChild(strip); roll.appendChild(pfMk('i','cs-mark top')); roll.appendChild(pfMk('i','cs-mark bot')); body.appendChild(roll);
+  const head = Array.from({length:8}, () => csRandDrop(drops)); head.forEach(d => strip.appendChild(csTile(d)));
   const res = pfMk('div','cs-result'); res.hidden = true; res.setAttribute('role','status'); res.setAttribute('aria-live','polite'); body.appendChild(res);
-  body.appendChild(pfMk('div','pf-shop-group','Что может выпасть'));
+  // призы и шансы
+  const gh = pfMk('div','sh-group'); gh.appendChild(pfMk('span',null,'Что может выпасть')); gh.appendChild(pfMk('b',null,String(drops.length))); body.appendChild(gh);
   const dl = pfMk('div','cs-drops');
-  [...drops].sort((a,b) => a.chance - b.chance).forEach(d => { const t = csTile(d); t.appendChild(pfMk('div','cs-ch',d.chance+'%')); dl.appendChild(t); });
+  [...drops].sort((x,y) => x.chance - y.chance).forEach(d => {
+    const it = pfMk('div','cs-drop'+(d.tier && d.tier!=='common' ? ' t-'+d.tier : '')); it.appendChild(csIcon(d));
+    const tx = pfMk('div','cs-dtx'); tx.appendChild(pfMk('b',null,d.label)); tx.appendChild(pfMk('small',null,CS_TIER_RU[d.tier] || '')); it.appendChild(tx);
+    const ch = pfMk('div','cs-dch'); ch.appendChild(pfMk('b',null,d.chance+'%')); const bar = pfMk('span','bar'), fill = pfMk('i'); fill.style.width = Math.max(4, Math.min(100, d.chance*2))+'%'; bar.appendChild(fill); ch.appendChild(bar); it.appendChild(ch);
+    dl.appendChild(it);
+  });
   body.appendChild(dl);
 
   open.addEventListener('click', async () => {
@@ -4607,7 +4810,9 @@ function pfOpenEditor(){
   pfEl('pfAccent').value = d.uiAccent || PF_DEF_ACCENT; pfRadio('pfTh', d.uiTheme==='light' ? 'light' : 'dark');
   [['Text','uiText','#f2f2f2'],['Border','uiBorder',d.uiAccent || PF_DEF_ACCENT],['Back','uiBg','#0d0d0d']].forEach(([n,k,def]) => { pfEl('pf'+n).value = d[k] || def; pfEl('pf'+n+'On').checked = !!d[k]; });
   pfEl('pfHidden').checked = !!d.hidden; pfEl('pfHideBal').checked = !!d.hideBalance;
-  pfEl('pfStatus').textContent = ''; pfSyncOutputs(); pfSyncImgUi();
+  pfEl('pfStatus').textContent = ''; pfEl('pfDescErr').hidden = true;
+  ['Banner','Bg'].forEach(n => { pfEl('pfUpMsg'+n).dataset.live = ''; });
+  pfSyncOutputs(); pfSyncImgUi(); pfSyncUpNotes();
 }
 function pfCloseEditor(){ PF.editing = false; if(PF.data) pfRender(PF.data); }
 
@@ -4632,35 +4837,53 @@ async function pfCompress(file, kind){
   }
   throw new Error('too_big');
 }
+/* Сообщение под полем загрузки баннера или фона (live = «только что произошло», его не затирает сохранённая причина) */
+function pfUpMsg(kind, text, err){
+  const el = pfEl('pfUpMsg'+(kind==='bg' ? 'Bg' : 'Banner')); el.dataset.live = text ? '1' : '';
+  el.className = 'pf-upmsg'+(err ? ' err' : ''); el.textContent = text || '';
+}
+/* Сохранённая причина прошлого отказа (ИИ или модератор) показывается под полем, пока человек не загрузит новую картинку */
+function pfSyncUpNotes(){
+  ['banner','bg'].forEach(kind => {
+    const el = pfEl('pfUpMsg'+(kind==='bg' ? 'Bg' : 'Banner')); if(el.dataset.live==='1') return;
+    const n = PF.data && PF.data.imgNote && PF.data.imgNote[kind];
+    el.className = 'pf-upmsg'+(n ? ' err' : ''); el.textContent = n && n.r ? 'Прошлая картинка не принята. '+n.r : '';
+  });
+}
 function pfAfterImg(d){
-  PF.data = Object.assign(PF.data, { img:d.img, imgState:d.imgState, bannerMode:d.bannerMode, bgMode:d.bgMode });
+  PF.data = Object.assign(PF.data, { img:d.img, imgState:d.imgState, imgNote:d.imgNote, bannerMode:d.bannerMode, bgMode:d.bgMode });
   pfRadio('pfBn', d.bannerMode); pfRadio('pfBgM', d.bgMode);
-  pfSyncImgUi(); pfPreview();
+  pfSyncImgUi(); pfSyncUpNotes(); pfPreview();
 }
 async function pfUpload(kind, file){
-  const st = pfEl('pfStatus'); if(!file) return;
-  const fail = m => { st.className = 'pf-status err'; st.textContent = m; };
+  if(!file) return;
+  const fail = m => pfUpMsg(kind, m, true);
   if(!/^image\/(jpeg|png|webp)$/.test(file.type)) return fail('Нужен файл JPEG, PNG или WebP');
   if(file.size > 5*1024*1024) return fail('Файл больше 5 МБ. Выберите картинку поменьше.');
-  st.className = 'pf-status'; st.textContent = 'Сжимаю и загружаю…';
+  pfUpMsg(kind, 'Сжимаю и загружаю…', false);
   try {
     const data = await pfCompress(file, kind);
     const r = await pfSend('PUT','/api/img/'+kind,{ data });
     if(!r.ok){
       const e = await pfJson(r);
-      if(e.error==='content_blocked') return fail('Картинка не прошла проверку'+(pfCatText(e.categories) ? ': '+pfCatText(e.categories) : '')+'. Выберите другую.');
-      return fail({ bad_type:'Этот тип файла не подходит', too_big:'Картинка больше 5 МБ', profile_blocked:'Вам запрещено менять профиль',
-        moderation_unavailable:'Проверка картинок сейчас недоступна, попробуйте позже', too_many:'Слишком много попыток, подождите несколько минут' }[e.error] || 'Не удалось загрузить');
+      if(e.error==='content_blocked'){
+        const why = e.note || 'Не прошла проверку'+(pfCatText(e.categories) ? ': '+pfCatText(e.categories) : '')+'.';
+        if(PF.data) PF.data.imgNote = Object.assign({}, PF.data.imgNote, { [kind]:{ r:why } });
+        return fail(why+' Выберите другую картинку.');
+      }
+      return fail(({ bad_type:'Этот тип файла не подходит', too_big:'Картинка больше 5 МБ', profile_blocked:'Вам запрещено менять профиль',
+        moderation_unavailable:'Проверка картинок сейчас недоступна, попробуйте позже', too_many:'Слишком много попыток, подождите несколько минут' }[e.error] || 'Не удалось загрузить')
+        +(e.hint ? ' Для модераторов: '+e.hint : ''));
     }
     const nd = await r.json(); pfAfterImg(nd);
-    st.textContent = nd.imgState && nd.imgState[kind]==='pending' ? 'Загружено: картинка на проверке у модераторов, пока её видите только вы' : 'Загружено';
+    pfUpMsg(kind, nd.imgState && nd.imgState[kind]==='pending' ? 'Загружено: картинка на проверке у модераторов, пока её видите только вы' : 'Загружено', false);
   } catch(e){ fail(e && e.message==='too_big' ? 'Не удалось сжать картинку до нужного размера' : 'Не удалось обработать картинку'); }
 }
 async function pfRemoveImg(kind){
   try {
     const r = await pfSend('DELETE','/api/img/'+kind); if(!r.ok) throw new Error(r.status);
-    pfAfterImg(await r.json()); pfEl('pfStatus').textContent = 'Убрано';
-  } catch(e){ pfEl('pfStatus').className = 'pf-status err'; pfEl('pfStatus').textContent = 'Не удалось убрать'; }
+    pfAfterImg(await r.json()); pfUpMsg(kind, 'Убрано', false);
+  } catch(e){ pfUpMsg(kind, 'Не удалось убрать', true); }
 }
 [['Banner','banner'],['Bg','bg']].forEach(([n, kind]) => {
   const inp = pfEl('pfFile'+n);
@@ -4682,30 +4905,101 @@ pfEl('pfCopy').addEventListener('click', () => {
 pfEl('pfMod').addEventListener('click', async () => {
   if(!PF.data || PF.data.own || !PF.data.canModerate) return;
   const want = !PF.data.modHidden;
-  if(want && !confirm('Скрыть профиль «'+(PF.data.name||'')+'» от обычных игроков?')) return;
+  let reason = '';
+  if(want){                                                         // prompt заодно служит подтверждением; «Отмена» ничего не меняет
+    const r0 = prompt('Скрыть профиль «'+(PF.data.name||'')+'» от обычных пользователей?\nПричина (её увидит владелец, можно оставить пустой):', '');
+    if(r0===null) return; reason = r0.trim();
+  }
   try {
-    const r = await pfSend('PUT','/api/profile/'+encodeURIComponent(PF.data.id),{ modHidden:want });
+    const r = await pfSend('PUT','/api/profile/'+encodeURIComponent(PF.data.id),{ modHidden:want, reason });
     if(!r.ok) throw new Error(r.status);
-    PF.data.modHidden = want; pfRender(PF.data); showToast(want ? 'Профиль скрыт' : 'Профиль возвращён');
+    PF.data.modHidden = want; PF.data.modHiddenReason = want ? reason : ''; pfRender(PF.data); showToast(want ? 'Профиль скрыт' : 'Профиль возвращён');
   } catch(e){ showToast('Не удалось изменить видимость профиля'); }
 });
 pfEl('pfAdm').addEventListener('click', () => { if(PF.data){ AD.prefill = PF.data.id; location.hash = '#admin'; } });
 pfEl('pfSave').addEventListener('click', async () => {
   const d = pfDraft(), st = pfEl('pfStatus');
-  st.className = 'pf-status'; st.textContent = 'Сохраняю…';
+  st.className = 'pf-status'; st.textContent = 'Сохраняю…'; pfEl('pfDescErr').hidden = true;
   try {
     const r = await pfSend('PUT','/api/profile',{ bannerMode:d.bannerMode, bannerGrad:d.bannerGrad, bgMode:d.bgMode, bgGrad:d.bgGrad, bgBlur:d.bgBlur,
       desc:d.desc, uiAccent:d.uiAccent, uiTheme:d.uiTheme, uiText:d.uiText, uiBorder:d.uiBorder, uiBg:d.uiBg, hidden:pfEl('pfHidden').checked, hideBalance:pfEl('pfHideBal').checked });
-    if(!r.ok){ const e = await pfJson(r); throw new Error(e.error || r.status); }
+    if(!r.ok){ const e = await pfJson(r), er = new Error(e.error || r.status); er.what = e.what; throw er; }
     PF.data = await r.json(); PF.editing = false;
     pfRender(PF.data); showToast('Профиль сохранён');
-  } catch(e){ st.className='pf-status err'; st.textContent = e.message==='profile_blocked' ? 'Вам запрещено менять профиль' : 'Не удалось сохранить'; }
+  } catch(e){
+    st.className='pf-status err';
+    if(e.message==='desc_contacts'){                                // причина показывается под самим описанием
+      st.textContent = 'Не сохранено: исправьте описание';
+      const de = pfEl('pfDescErr'); de.hidden = false;
+      de.textContent = 'В описании нельзя оставлять ссылки, номера телефонов, e-mail и @ники'+(e.what ? ' (найдено: '+e.what+')' : '')+'. Уберите их и сохраните снова.';
+      pfEl('pfDescIn').focus();
+    } else st.textContent = e.message==='profile_blocked' ? 'Вам запрещено менять профиль' : 'Не удалось сохранить';
+  }
+});
+
+/* ============================================================
+   ПРАВИЛА САЙТА в профиле. Текст лежит в json/rulesFILE и меняется без правки кода; если файл не загрузился, показывается запасной вариант.
+============================================================ */
+const PF_RULES_FALLBACK = { intro:'Правила сайта временно недоступны. Основное: без рекламы и ссылок в описании и на картинках, без 18+ и насилия, без оскорблений.', sections:[] };
+let PF_RULES_DONE = false;
+async function pfLoadRules(){
+  if(PF_RULES_DONE) return; PF_RULES_DONE = true;
+  let d = null;
+  try { const r = await fetch('/json/rulesFILE', { cache:'no-store' }); if(r.ok) d = await r.json(); } catch(e){}
+  if(!d || !Array.isArray(d.sections)) d = PF_RULES_FALLBACK;
+  const box = pfEl('pfRulesBody'); box.textContent = '';
+  if(d.intro) box.appendChild(pfMk('p','pf-rules-intro', String(d.intro)));
+  const grid = pfMk('div','pf-rules-grid');
+  d.sections.forEach((sec, i) => {
+    const c = pfMk('section','pf-rule'), h = pfMk('h4'); h.appendChild(pfMk('span','n', String(i+1))); h.appendChild(document.createTextNode(String(sec.title || '')));
+    c.appendChild(h); const ul = pfMk('ul'); (sec.items || []).forEach(t => ul.appendChild(pfMk('li',null,String(t)))); c.appendChild(ul); grid.appendChild(c);
+  });
+  box.appendChild(grid);
+  if(d.footer) box.appendChild(pfMk('p','pf-rules-foot', String(d.footer)));
+}
+pfEl('pfRules').addEventListener('toggle', () => { if(pfEl('pfRules').open) pfLoadRules(); });
+pfEl('pfRulesLink').addEventListener('click', () => { const r = pfEl('pfRules'); r.open = true; pfLoadRules(); r.scrollIntoView({ behavior:'smooth', block:'center' }); });
+
+/* ============================================================
+   ЖАЛОБЫ НА ПРОФИЛИ. Подаёт любой вошедший пользователь, рассматривают модераторы (вкладка «Жалобы» в админ-панели).
+   Не рассмотренная за 2 дня жалоба отклоняется сама (это делает Worker).
+============================================================ */
+const PF_REP = { ads:'Реклама', insult:'Оскорбления или травля', inappropriate:'Неприемлемый контент', impersonation:'Выдаёт себя за другого', other:'Другое' };
+const PF_REP_ERR = { already_reported:'Вы уже отправляли жалобу на этот профиль, дождитесь решения', recently_reviewed:'Вашу жалобу на этот профиль недавно рассматривали, повторно можно через сутки',
+  too_many:'Слишком много жалоб подряд, подождите несколько минут', self_report:'На себя жаловаться нельзя', not_found:'Профиль недоступен', profile_blocked:'Вам запрещено пользоваться профилем', no_profile:'У вас ещё нет профиля' };
+Object.keys(PF_REP).forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = PF_REP[k]; pfEl('pfRepReason').appendChild(o); });
+function pfSetReport(on){
+  const el = pfEl('pfReport'); el.hidden = !on; document.body.style.overflow = (on || PF.shop) ? 'hidden' : '';
+  if(on){ PF.repFocus = document.activeElement; pfEl('pfRepReason').focus(); }
+  else if(PF.repFocus){ try { PF.repFocus.focus(); } catch(e){} PF.repFocus = null; }
+}
+pfEl('pfRep').addEventListener('click', () => {
+  if(!PF.data || PF.data.own) return;
+  pfEl('pfRepWho').textContent = 'Профиль: '+(PF.data.name || PF.data.id);
+  pfEl('pfRepReason').value = 'ads'; pfEl('pfRepText').value = ''; pfEl('pfRepMsg').textContent = ''; pfEl('pfRepSend').disabled = false;
+  pfSetReport(true);
+});
+pfEl('pfReportX').addEventListener('click', () => pfSetReport(false));
+pfEl('pfRepCancel').addEventListener('click', () => pfSetReport(false));
+pfEl('pfReport').addEventListener('click', e => { if(e.target===pfEl('pfReport')) pfSetReport(false); });
+document.addEventListener('keydown', e => { if(e.key==='Escape' && !pfEl('pfReport').hidden) pfSetReport(false); });
+pfEl('pfRepSend').addEventListener('click', async () => {
+  if(!PF.data || PF.data.own) return;
+  const btn = pfEl('pfRepSend'), msg = pfEl('pfRepMsg'); btn.disabled = true; msg.className = 'pf-status'; msg.textContent = 'Отправляю…';
+  try {
+    const r = await pfSend('POST','/api/reports',{ id:PF.data.id, reason:pfEl('pfRepReason').value, comment:pfEl('pfRepText').value.trim() }), d = await pfJson(r);
+    if(!r.ok){ msg.className = 'pf-status err'; msg.textContent = PF_REP_ERR[d.error] || 'Не удалось отправить жалобу'; btn.disabled = false; return; }
+    pfSetReport(false); showToast('Жалоба отправлена. Модераторы рассмотрят её в течение '+Math.max(1, Math.round((d.hours || 48)/24))+' дн.');
+  } catch(e){ msg.className = 'pf-status err'; msg.textContent = 'Нет связи с сервером'; btn.disabled = false; }
 });
 
 /* ============================================================
    АДМИН-ПАНЕЛЬ (#admin). Видна только стаффу; все действия проверяет Worker.
 ============================================================ */
-const AD = { prefill:null, ready:false, cat:null };
+const AD = { prefill:null, ready:false, cat:null, unbanned:{} };
+/* Хранилище (KV) обновляется с задержкой до минуты, поэтому только что снятые баны не показываем как действующие */
+const adUnbanned = id => AD.unbanned[id] && Date.now() - AD.unbanned[id] < 120000;
+const AD_UNBAN_NOTE = 'Бан снят. Для пользователя изменение вступит в силу в течение минуты: так обновляется хранилище.';
 function adState(msg){ pfEl('stfMain').hidden = true; const s = pfEl('stfState'); s.hidden = false; s.textContent = msg; }
 async function adOpen(){
   showPage('staffpanel');
@@ -4718,18 +5012,18 @@ async function adOpen(){
     const me = await r.json();
     if(!me.staff){
       const names = (me.roles || []).map(x => (x.name || 'без названия')+' ('+x.id+')').join(', ') || 'ролей нет';
-      return adState('Нет доступа: ни одна из ваших ролей не входит в STAFF_ROLE_ID на Worker. Ваши роли: '+names);
+      return adState('Нет доступа. Вы не модератор сайта');
     }
   } catch(e){ return adState('Нет связи с сервером.'); }
   pfEl('stfState').hidden = true; pfEl('stfMain').hidden = false;
   setTimeout(() => { const bx = document.querySelector('#staffpanel .stf-box'); if(!bx || bx.offsetHeight===0 || getComputedStyle(bx).display==='none') showToast('Админ-панель скрыта расширением браузера (блокировщиком рекламы). Отключите его для этого сайта.'); }, 700);
-  adTab('users'); adListReset(); adReviewCount();
+  adTab('users'); adListReset(); adReviewCount(); adReportCount();
   if(AD.prefill){ pfEl('stfId').value = AD.prefill; AD.prefill = null; adFind(); }
 }
 function adTab(t){
   document.querySelectorAll('#stfTabs button').forEach(b => b.classList.toggle('on', b.dataset.tab===t));
-  ['users','bans','badges','review','logs'].forEach(n => { pfEl('stf'+n.charAt(0).toUpperCase()+n.slice(1)).hidden = t!==n; });
-  if(t==='bans') adLoadBans(); if(t==='badges') adLoadBadges(); if(t==='review') adLoadReview(); if(t==='logs') adLogsReset();
+  ['users','bans','badges','review','reports','logs'].forEach(n => { pfEl('stf'+n.charAt(0).toUpperCase()+n.slice(1)).hidden = t!==n; });
+  if(t==='bans') adLoadBans(); if(t==='badges') adLoadBadges(); if(t==='review') adLoadReview(); if(t==='reports') adLoadReports(); if(t==='logs') adLogsReset();
 }
 pfEl('stfTabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if(b) adTab(b.dataset.tab); });
 const adErr = { forbidden:'Нет прав', target_protected:'Нельзя: этот человек не ниже вас по должности (президент > разработчик > модератор)', not_found:'Не найдено', bad_body:'Неверные данные', bad_value:'Неверное значение' };
@@ -4745,7 +5039,15 @@ const adDate = ts => ts ? new Date(ts).toLocaleString('ru-RU') : '';
 const AD_DUR = [['Навсегда',0],['1 час',3600],['6 часов',21600],['1 день',86400],['3 дня',259200],['7 дней',604800],['30 дней',2592000]];
 const adUntil = b => !b.until ? 'навсегда' : (b.until <= Date.now() ? 'истёк '+adDate(b.until) : 'до '+adDate(b.until));
 function adDurSelect(){ const sel = document.createElement('select'); sel.className = 'input-text'; sel.title = 'Срок бана'; AD_DUR.forEach(([t,v]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.appendChild(o); }); return sel; }
-const adBtn = (text, fn, cls) => { const b = pfMk('button','btn-outline'+(cls?' '+cls:''),text); b.type='button'; b.addEventListener('click', fn); return b; };
+/* ---- оформление админки: кнопки, чипы, счётчики на вкладках, аватары ---- */
+const adBtn = (text, fn, cls) => { const b = pfMk('button','btn-outline stf-btn'+(cls?' '+cls:''),text); b.type='button'; b.addEventListener('click', fn); return b; };
+const adChip = (text, tone, title) => { const c = pfMk('span','stf-chip'+(tone?' '+tone:''),text); if(title) c.title = title; return c; };
+function adSetCount(id, label, n){ const b = pfEl(id); b.textContent = ''; b.appendChild(pfMk('span',null,label)); if(n) b.appendChild(pfMk('b','stf-cnt',String(n))); }
+function adAvatar(u, cls){
+  const av = pfMk('span', cls || 'stf-uava'), first = ((u && u.name) || '?').charAt(0).toUpperCase();
+  if(u && u.avatar && PF_HASH_RE.test(u.avatar) && PF_ID_RE.test(u.id)){ const im = new Image(); im.alt = ''; im.src = 'https://cdn.discordapp.com/avatars/'+u.id+'/'+u.avatar+'.png?size=128'; im.onerror = () => { av.textContent = first; }; av.appendChild(im); } else av.textContent = first;
+  return av;
+}
 
 async function adFind(){
   const id = pfEl('stfId').value.trim(), box = pfEl('stfUser'); box.textContent = '';
@@ -4758,61 +5060,83 @@ async function adFind(){
     if(r.ok) d = await r.json(); else if(r.status!==404){ box.textContent = ''; box.appendChild(pfMk('div','stf-state','Ошибка '+r.status)); return; }
   } catch(e){ box.textContent = ''; box.appendChild(pfMk('div','stf-state','Нет связи с сервером.')); return; }
   const bn = banList.find(b => b.id===id);
-  adRenderUser(id, d, bn && !(bn.until && bn.until <= Date.now()) ? bn : null);
+  adRenderUser(id, d, bn && !(bn.until && bn.until <= Date.now()) && !adUnbanned(id) ? bn : null);
 }
-function adRenderUser(id, d, ban){
+function adRenderUser(id, d, ban, notice){
   const box = pfEl('stfUser'); box.textContent = '';
-  const card = pfMk('div','stf-card');
-  card.appendChild(pfMk('h3',null, d ? (d.name||'Игрок') : 'Профиль не найден'));
-  card.appendChild(pfMk('div','stf-meta','Discord ID: '+id));
+  const card = pfMk('div','stf-card stf-user');
+  if(notice) card.appendChild(pfMk('div','stf-notice',notice));
   const refresh = () => adFind();
+  // шапка: аватар, имя, ID, статусы
+  const head = pfMk('div','stf-uhead');
+  head.appendChild(adAvatar(d ? Object.assign({ id }, d) : { id, name:'?' }, 'stf-uava big'));
+  const who = pfMk('div','stf-uwho'); who.appendChild(pfMk('h3',null, d ? (d.name||'Пользователь') : 'Профиль не найден'));
+  const idl = pfMk('div','stf-meta'); idl.appendChild(document.createTextNode('Discord ID: '+id+' '));
+  const cp = pfMk('button','stf-copy','копировать'); cp.type = 'button'; cp.addEventListener('click', () => { if(navigator.clipboard) navigator.clipboard.writeText(id).then(() => showToast('ID скопирован')).catch(() => {}); });
+  idl.appendChild(cp); who.appendChild(idl);
+  const chips = pfMk('div','stf-chips');
   if(d){
-    const flags = []; if(d.modHidden) flags.push('скрыт модератором'); if(d.hidden) flags.push('скрыт владельцем'); if(d.siteRank==='president') flags.push('президент'); else if(d.siteRank==='developer') flags.push('разработчик сайта'); else if(d.staff) flags.push('модератор');
-    if(flags.length) card.appendChild(pfMk('div','stf-meta','Статус: '+flags.join(', ')));
-    const a = pfMk('a',null,'Открыть профиль'); a.href = '#u/'+id; a.style.cssText = 'font-size:12px;text-decoration:underline;'; card.appendChild(a);
+    if(d.modHidden) chips.appendChild(adChip('Скрыт модератором','warn', d.modHiddenReason || 'причина не указана'));
+    if(d.hidden) chips.appendChild(adChip('Скрыт владельцем','mute'));
+    if(d.siteRank==='president') chips.appendChild(adChip('Президент','info')); else if(d.siteRank==='developer') chips.appendChild(adChip('Разработчик сайта','info')); else if(d.staff) chips.appendChild(adChip('Модератор','info'));
+  }
+  if(ban) chips.appendChild(adChip(ban.kind==='site' ? 'Вход закрыт' : 'Профиль скрыт (бан)','bad'));
+  if(!chips.childNodes.length) chips.appendChild(adChip('Нарушений нет','ok'));
+  who.appendChild(chips);
+  if(d && d.modHidden) who.appendChild(pfMk('div','stf-meta','Причина скрытия: '+(d.modHiddenReason || 'не указана')));
+  head.appendChild(who);
+  if(d){ const a = pfMk('a','btn-outline stf-btn','Открыть профиль'); a.href = '#u/'+id; head.appendChild(a); }
+  card.appendChild(head);
+  const panel = title => { const p = pfMk('section','stf-panel'); p.appendChild(pfMk('h4',null,title)); return p; };
+  const grid = pfMk('div','stf-panels');
+  if(d){
     // картинки
-    const sec = pfMk('div','stf-sec'); sec.appendChild(pfMk('b',null,'Картинки'));
-    const row = pfMk('div','stf-imgs');
+    const ip = panel('Картинки'); const row = pfMk('div','stf-imgs');
     [['banner','Баннер'],['bg','Фон']].forEach(([k, label]) => {
-      const cell = pfMk('div','stf-img'); cell.appendChild(pfMk('span',null,label));
-      if(d.img && d.img[k]){
-        const im = new Image(); im.alt = label; cell.appendChild(im);
-        pfImg(id,k,d.img[k]).then(u => { im.src = u; }).catch(() => {});
-        cell.appendChild(adBtn('Удалить', async () => { if(!confirm('Удалить картинку «'+label+'» игрока?')) return; if(await adCall('DELETE','/api/admin/img/'+id+'/'+k,undefined,'Картинка удалена')) refresh(); }, 'stf-danger'));
-      } else cell.appendChild(pfMk('span','stf-meta','нет'));
-      row.appendChild(cell);
+      const cell = pfMk('div','stf-img'), th = pfMk('div','stf-thumb'), has = d.img && d.img[k];
+      if(has){ const im = new Image(); im.alt = label; th.appendChild(im); pfImg(id,k,d.img[k]).then(u => { im.src = u; }).catch(() => {}); } else th.appendChild(pfMk('span',null,'нет'));
+      cell.appendChild(th);
+      const cap = pfMk('div','stf-cap'); cap.appendChild(pfMk('span',null,label));
+      if(has) cap.appendChild(adBtn('Удалить', async () => { const why = prompt('Удалить картинку «'+label+'» пользователя?\nПричина (её увидит владелец, можно оставить пустой):', ''); if(why===null) return; if(await adCall('DELETE','/api/admin/img/'+id+'/'+k+'?reason='+encodeURIComponent(why.trim()),undefined,'Картинка удалена')) refresh(); }, 'stf-danger sm'));
+      cell.appendChild(cap); row.appendChild(cell);
     });
-    sec.appendChild(row); card.appendChild(sec);
+    ip.appendChild(row); grid.appendChild(ip);
     // бейджи
-    const bs = pfMk('div','stf-sec'); bs.appendChild(pfMk('b',null,'Бейджи'));
-    const owned = pfMk('div','stf-row');
-    if(!(d.badges||[]).length) owned.appendChild(pfMk('span','stf-meta','нет бейджей'));
-    (d.badges||[]).forEach(bid => { if(!PF_NAMES[bid]) return; const c = pfMk('span','pf-tag',PF_NAMES[bid]+' '); c.appendChild(adBtn('Забрать', async () => { if(await adCall('POST','/api/admin/grant',{ id, badge:bid, grant:false },'Бейдж забран')) refresh(); }, 'stf-danger')); owned.appendChild(c); });
-    bs.appendChild(owned);
+    const bp = panel('Бейджи'); const owned = pfMk('div','stf-bchips');
+    (d.badges||[]).forEach(bid => {
+      if(!PF_NAMES[bid]) return;
+      const c = pfMk('span','stf-bchip'); const im = new Image(); im.alt = ''; im.src = pfBadgeSrc(bid); c.appendChild(im); c.appendChild(pfMk('span',null,PF_NAMES[bid]));
+      const x = pfMk('button','stf-x','×'); x.type = 'button'; x.title = 'Забрать бейдж'; x.setAttribute('aria-label','Забрать бейдж «'+PF_NAMES[bid]+'»');
+      x.addEventListener('click', async () => { if(await adCall('POST','/api/admin/grant',{ id, badge:bid, grant:false },'Бейдж забран')) refresh(); });
+      c.appendChild(x); owned.appendChild(c);
+    });
+    if(!owned.childNodes.length) owned.appendChild(pfMk('span','stf-meta','нет бейджей'));
+    bp.appendChild(owned);
     const gr = pfMk('div','stf-row'); const sel = document.createElement('select'); sel.className = 'input-text';
     Object.keys(PF_NAMES).filter(k => !(d.badges||[]).includes(k)).forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = PF_NAMES[k]; sel.appendChild(o); });
     if(sel.options.length){ gr.appendChild(sel); gr.appendChild(adBtn('Выдать бейдж', async () => { if(await adCall('POST','/api/admin/grant',{ id, badge:sel.value, grant:true },'Бейдж выдан')) refresh(); })); }
-    bs.appendChild(gr); card.appendChild(bs);
+    bp.appendChild(gr); grid.appendChild(bp);
     // профиль
-    const ps = pfMk('div','stf-sec'); ps.appendChild(pfMk('b',null,'Профиль'));
-    const pr = pfMk('div','stf-row');
-    pr.appendChild(adBtn(d.modHidden ? 'Вернуть профиль' : 'Скрыть профиль', async () => { if(await adCall('PUT','/api/profile/'+id,{ modHidden:!d.modHidden }, d.modHidden?'Профиль возвращён':'Профиль скрыт')) refresh(); }));
+    const pp = panel('Профиль'); const pr = pfMk('div','stf-row');
+    const hideWhy = pfMk('input','input-text grow'); hideWhy.placeholder = 'Причина скрытия (её увидит владелец)'; hideWhy.maxLength = 200; if(!d.modHidden) pr.appendChild(hideWhy);
+    pr.appendChild(adBtn(d.modHidden ? 'Вернуть профиль' : 'Скрыть профиль', async () => { if(await adCall('PUT','/api/profile/'+id,{ modHidden:!d.modHidden, reason:d.modHidden ? undefined : hideWhy.value }, d.modHidden?'Профиль возвращён':'Профиль скрыт')) refresh(); }));
     pr.appendChild(adBtn('Удалить профиль', async () => { if(!confirm('Удалить профиль «'+(d.name||id)+'» вместе со всеми картинками и бейджами? Это нельзя отменить.')) return; if(await adCall('DELETE','/api/admin/profile/'+id,undefined,'Профиль удалён')){ refresh(); adListReset(); } }, 'stf-danger'));
-    ps.appendChild(pr); card.appendChild(ps);
+    pp.appendChild(pr); grid.appendChild(pp);
   }
-  // баны
-  const ks = pfMk('div','stf-sec'); ks.appendChild(pfMk('b',null,'Бан'));
+  // бан
+  const kp = panel('Бан');
   if(ban){
-    ks.appendChild(pfMk('div','stf-meta','Сейчас: '+(ban.kind==='site' ? 'вход на сайт закрыт' : 'запрещён профиль')+(ban.reason ? ' — '+ban.reason : '')+' ('+(ban.byName||'')+', '+adDate(ban.at)+') · '+adUntil(ban)));
-    const r = pfMk('div','stf-row'); r.appendChild(adBtn('Снять бан', async () => { if(await adCall('DELETE','/api/admin/ban/'+id,undefined,'Бан снят')) refresh(); })); ks.appendChild(r);
+    kp.appendChild(pfMk('div','stf-banline',(ban.kind==='site' ? 'Вход на сайт закрыт' : 'Профиль скрыт')+(ban.reason ? ': '+ban.reason : '. Причина не указана')));
+    kp.appendChild(pfMk('div','stf-meta',(ban.byName||'—')+' · '+adDate(ban.at)+' · '+adUntil(ban)));
+    const r = pfMk('div','stf-row'); r.appendChild(adBtn('Снять бан', async () => { if(await adCall('DELETE','/api/admin/ban/'+id,undefined,'Бан снят')){ AD.unbanned[id] = Date.now(); adRenderUser(id, d, null, AD_UNBAN_NOTE); } })); kp.appendChild(r);
   } else {
-    if(!d) ks.appendChild(pfMk('div','stf-meta','Можно заблокировать заранее: человек не сможет создать аккаунт.'));
+    if(!d) kp.appendChild(pfMk('div','stf-meta','Можно заблокировать заранее: человек не сможет создать аккаунт.'));
     const r = pfMk('div','stf-row'); const reason = pfMk('input','input-text grow'); reason.placeholder = 'Причина (до 200 символов)'; reason.maxLength = 200; r.appendChild(reason); const dur = adDurSelect(); r.appendChild(dur);
-    r.appendChild(adBtn('Закрыть вход (бан)', async () => { if(!confirm('Закрыть этому игроку вход на сайт?')) return; if(await adCall('PUT','/api/admin/ban',{ id, kind:'site', reason:reason.value, duration:+dur.value },'Игрок заблокирован')) refresh(); }, 'stf-danger'));
-    r.appendChild(adBtn('Запретить профиль', async () => { if(await adCall('PUT','/api/admin/ban',{ id, kind:'profile', reason:reason.value, duration:+dur.value },'Профиль запрещён')) refresh(); }, 'stf-danger'));
-    ks.appendChild(r);
+    r.appendChild(adBtn('Закрыть вход (бан)', async () => { if(!confirm('Закрыть этому пользователю вход на сайт?')) return; if(await adCall('PUT','/api/admin/ban',{ id, kind:'site', reason:reason.value, duration:+dur.value },'Пользователь заблокирован')) refresh(); }, 'stf-danger'));
+    r.appendChild(adBtn('Скрыть профиль', async () => { if(await adCall('PUT','/api/admin/ban',{ id, kind:'profile', reason:reason.value, duration:+dur.value },'Профиль скрыт')) refresh(); }, 'stf-danger'));
+    kp.appendChild(r);
   }
-  card.appendChild(ks); box.appendChild(card);
+  grid.appendChild(kp); card.appendChild(grid); box.appendChild(card);
 }
 /* все пользователи сайта: порциями по 50, следующая порция подгружается при прокрутке списка */
 const AD_LIST = { cursor:null, loading:false, done:false, n:0 };
@@ -4836,11 +5160,10 @@ async function adListMore(){
 }
 function adListRow(u){
   const row = pfMk('button','stf-urow'); row.type = 'button'; row.dataset.q = ((u.name||'')+' '+u.id).toLowerCase();
-  const av = pfMk('span','stf-uava'), first = (u.name||'?').charAt(0).toUpperCase();
-  if(u.avatar && PF_HASH_RE.test(u.avatar) && PF_ID_RE.test(u.id)){ const im = new Image(); im.alt = ''; im.src = 'https://cdn.discordapp.com/avatars/'+u.id+'/'+u.avatar+'.png?size=64'; im.onerror = () => { av.textContent = first; }; av.appendChild(im); } else av.textContent = first;
-  row.appendChild(av);
+  row.appendChild(adAvatar(u));
   const t = pfMk('span','stf-utxt'); t.appendChild(pfMk('b',null,u.name || '(без имени)')); t.appendChild(pfMk('small',null,u.id)); row.appendChild(t);
-  if(u.hidden) row.appendChild(pfMk('span','pf-tag','скрыт'));
+  if(u.hidden) row.appendChild(adChip('скрыт','mute'));
+  row.appendChild(pfMk('span','stf-go','›'));
   row.addEventListener('click', () => { pfEl('stfId').value = u.id; adFind(); pfEl('stfUser').scrollIntoView({ behavior:'smooth', block:'nearest' }); });
   pfEl('stfList').appendChild(row);
 }
@@ -4851,85 +5174,128 @@ if('IntersectionObserver' in window) new IntersectionObserver(es => { if(es.some
 pfEl('stfFind').addEventListener('click', adFind);
 pfEl('stfId').addEventListener('keydown', e => { if(e.key==='Enter') adFind(); });
 
-async function adLoadBans(){
+async function adLoadBans(note){
   const box = pfEl('stfBans'); box.textContent = ''; box.appendChild(pfMk('div','stf-state','Загрузка…'));
   const d = await adCall('GET','/api/admin/bans'); box.textContent = '';
   if(!d){ box.appendChild(pfMk('div','stf-state','Не удалось загрузить список.')); return; }
+  const addp = pfMk('section','stf-panel'); addp.appendChild(pfMk('h4',null,'Новый бан'));
   const add = pfMk('div','stf-row'); const idIn = pfMk('input','input-text'); idIn.placeholder = 'Discord ID'; idIn.maxLength = 25; idIn.inputMode = 'numeric';
-  const kind = document.createElement('select'); kind.className = 'input-text'; [['site','Закрыть вход'],['profile','Запретить профиль']].forEach(([v,t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; kind.appendChild(o); });
+  const kind = document.createElement('select'); kind.className = 'input-text'; [['site','Закрыть вход'],['profile','Скрыть профиль']].forEach(([v,t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; kind.appendChild(o); });
   const why = pfMk('input','input-text grow'); why.placeholder = 'Причина'; why.maxLength = 200;
   const bdur = adDurSelect(); add.appendChild(idIn); add.appendChild(kind); add.appendChild(bdur); add.appendChild(why);
   add.appendChild(adBtn('Добавить', async () => { if(!PF_ID_RE.test(idIn.value.trim())) return showToast('Нужен Discord ID из цифр'); if(await adCall('PUT','/api/admin/ban',{ id:idIn.value.trim(), kind:kind.value, reason:why.value, duration:+bdur.value },'Бан добавлен')) adLoadBans(); }, 'stf-danger'));
-  box.appendChild(add);
-  if(!d.bans.length){ box.appendChild(pfMk('div','stf-state','Банов нет.')); return; }
-  const wrap = pfMk('div','stf-scroll'); const t = pfMk('table','stf-table');
-  const hr = t.createTHead().insertRow(); ['ID','Тип','Причина','Кто','Когда','Срок',''].forEach(h => hr.appendChild(pfMk('th',null,h)));
-  const tb = t.createTBody();
-  d.bans.forEach(b => {
-    const tr = tb.insertRow();
-    const idc = tr.insertCell(); const a = pfMk('a',null,b.id); a.href = '#admin'; a.addEventListener('click', e => { e.preventDefault(); adTab('users'); pfEl('stfId').value = b.id; adFind(); }); idc.appendChild(a);
-    tr.insertCell().textContent = b.kind==='site' ? 'вход закрыт' : 'профиль запрещён';
-    tr.insertCell().textContent = b.reason || '';
-    tr.insertCell().textContent = b.byName || '';
-    tr.insertCell().textContent = adDate(b.at);
-    tr.insertCell().textContent = adUntil(b);
-    tr.insertCell().appendChild(adBtn('Снять', async () => { if(await adCall('DELETE','/api/admin/ban/'+b.id,undefined,'Бан снят')) adLoadBans(); }));
+  addp.appendChild(add); box.appendChild(addp);
+  if(note) box.appendChild(pfMk('div','stf-notice',note));
+  box.appendChild(pfMk('p','stf-hint','Снятие бана доходит до сайта в течение минуты: хранилище обновляется с небольшой задержкой.'));
+  const bans = (d.bans || []).filter(b => !adUnbanned(b.id));
+  if(!bans.length){ box.appendChild(pfMk('div','stf-state','Банов нет.')); return; }
+  const list = pfMk('div','stf-bans');
+  bans.forEach(b => {
+    const it = pfMk('div','stf-ban '+(b.kind==='site' ? 'site' : 'profile')), main = pfMk('div','stf-banmain'), top = pfMk('div','stf-bantop');
+    const a = pfMk('a',null,b.id); a.href = '#admin'; a.addEventListener('click', e => { e.preventDefault(); adTab('users'); pfEl('stfId').value = b.id; adFind(); }); top.appendChild(a);
+    top.appendChild(adChip(b.kind==='site' ? 'Вход закрыт' : 'Профиль скрыт','bad')); top.appendChild(adChip(adUntil(b), b.until ? 'warn' : 'mute'));
+    main.appendChild(top); main.appendChild(pfMk('div','stf-banwhy', b.reason || 'Причина не указана')); main.appendChild(pfMk('div','stf-meta',(b.byName || '—')+' · '+adDate(b.at)));
+    it.appendChild(main);
+    it.appendChild(adBtn('Снять бан', async () => { if(await adCall('DELETE','/api/admin/ban/'+b.id,undefined,'Бан снят')){ AD.unbanned[b.id] = Date.now(); adLoadBans(AD_UNBAN_NOTE); } }));
+    list.appendChild(it);
   });
-  wrap.appendChild(t); box.appendChild(wrap);
+  box.appendChild(list);
 }
 
 /* ----- очередь проверки: картинки, которые ИИ счёл спорными ----- */
 async function adReviewCount(){
   const d = await adCallQuiet('GET','/api/admin/review'); const b = pfEl('stfRevTab');
-  b.textContent = d && d.items.length ? 'Проверка ('+d.items.length+')' : 'Проверка';
+  adSetCount('stfRevTab','Проверка', d ? d.items.length : 0);
 }
 async function adCallQuiet(method, path){ try { const r = await pfSend(method, path); return r.ok ? await r.json() : null; } catch(e){ return null; } }
 async function adLoadReview(){
   const box = pfEl('stfReview'); box.textContent = ''; box.appendChild(pfMk('div','stf-state','Загрузка…'));
   const d = await adCall('GET','/api/admin/review'); box.textContent = '';
   if(!d){ box.appendChild(pfMk('div','stf-state','Не удалось загрузить очередь.')); return; }
-  box.appendChild(pfMk('p','pf-hint','Сюда попадают картинки, которые ИИ счёл спорными. Пока модератор не решит, их видят только владелец и модераторы. «Одобрить» открывает картинку всем, «Удалить» убирает её (владелец сможет загрузить другую).'));
-  pfEl('stfRevTab').textContent = d.items.length ? 'Проверка ('+d.items.length+')' : 'Проверка';
+  box.appendChild(pfMk('p','stf-hint','Сюда попадают картинки, которые ИИ счёл спорными (в том числе возможная реклама). Пока модератор не решит, их видят только владелец и модераторы. «Одобрить» открывает картинку всем, «Удалить» убирает её и показывает владельцу причину (он сможет загрузить другую).'));
+  adSetCount('stfRevTab','Проверка', d.items.length);
   if(!d.items.length){ box.appendChild(pfMk('div','stf-state','Очередь пуста.')); return; }
   d.items.forEach(it => {
-    const card = pfMk('div','stf-card'), row = pfMk('div','stf-rev');
-    const th = new Image(); th.className = 'th'; th.alt = ''; row.appendChild(th);
+    const card = pfMk('div','stf-card stf-rev'), th = new Image(); th.className = 'th'; th.alt = ''; card.appendChild(th);
     pfImg(it.id, it.kind, it.at).then(u => { th.src = u; }).catch(() => {});
-    const inf = pfMk('div','inf');
-    inf.appendChild(pfMk('b',null,(it.name || 'Игрок')+' · '+(it.kind==='banner' ? 'баннер' : 'фон')));
-    inf.appendChild(pfMk('div','stf-meta','Discord ID: '+it.id+' · '+adDate(it.at)));
-    const cats = pfMk('div'); (it.categories || []).forEach(c => cats.appendChild(pfMk('span','stf-cat',PF_CATS[c] || c))); if(cats.childNodes.length) inf.appendChild(cats);
-    if(it.reason) inf.appendChild(pfMk('div','stf-note','Оценка проверки: '+it.reason));
+    const inf = pfMk('div','inf'), top = pfMk('div','stf-bantop');
+    top.appendChild(pfMk('b',null,(it.name || 'Пользователь')+' · '+(it.kind==='banner' ? 'баннер' : 'фон')));
+    (it.categories || []).forEach(c => top.appendChild(adChip(PF_CATS[c] || c,'bad')));
+    inf.appendChild(top); inf.appendChild(pfMk('div','stf-meta','Discord ID: '+it.id+' · '+adDate(it.at)));
+    if(it.reason) inf.appendChild(pfMk('div','stf-quote','Оценка проверки: '+it.reason));
+    const rr = pfMk('div','stf-row'), rwhy = pfMk('input','input-text grow'); rwhy.placeholder = 'Причина удаления (её увидит владелец)'; rwhy.maxLength = 200; rr.appendChild(rwhy); inf.appendChild(rr);
     const btns = pfMk('div','stf-row');
-    const done = async act => { if(act==='reject' && !confirm('Удалить эту картинку?')) return; if(await adCall('POST','/api/admin/review',{ id:it.id, kind:it.kind, action:act }, act==='approve' ? 'Картинка одобрена' : 'Картинка удалена')) adLoadReview(); };
-    btns.appendChild(adBtn('Одобрить', () => done('approve')));
+    const done = async act => { if(act==='reject' && !confirm('Удалить эту картинку?')) return; if(await adCall('POST','/api/admin/review',{ id:it.id, kind:it.kind, action:act, reason:act==='reject' ? rwhy.value : undefined }, act==='approve' ? 'Картинка одобрена' : 'Картинка удалена')) adLoadReview(); };
+    btns.appendChild(adBtn('Одобрить', () => done('approve'), 'stf-primary'));
     btns.appendChild(adBtn('Удалить', () => done('reject'), 'stf-danger'));
-    btns.appendChild(adBtn('Открыть игрока', () => { adTab('users'); pfEl('stfId').value = it.id; adFind(); }));
-    inf.appendChild(btns); row.appendChild(inf); card.appendChild(row); box.appendChild(card);
+    btns.appendChild(adBtn('Открыть пользователя', () => { adTab('users'); pfEl('stfId').value = it.id; adFind(); }));
+    inf.appendChild(btns); card.appendChild(inf); box.appendChild(card);
+  });
+}
+
+/* ----- жалобы на профили (вкладка «Жалобы») ----- */
+const adLeft = ms => { const h = Math.floor(ms/3600000), m = Math.floor(ms%3600000/60000); return h ? h+' ч '+m+' мин' : m+' мин'; };
+async function adReportCount(){
+  const d = await adCallQuiet('GET','/api/admin/reports'); adSetCount('stfRepTab','Жалобы', d ? d.pending : 0);
+}
+async function adLoadReports(){
+  const box = pfEl('stfReports'); box.textContent = ''; box.appendChild(pfMk('div','stf-state','Загрузка…'));
+  const d = await adCall('GET','/api/admin/reports'); box.textContent = '';
+  if(!d){ box.appendChild(pfMk('div','stf-state','Не удалось загрузить жалобы.')); return; }
+  box.appendChild(pfMk('p','stf-hint','Жалобы пользователей на профили. Не рассмотренная за '+d.days+' дн. жалоба отклоняется автоматически. «Принять» значит, что жалоба обоснована: дальше действуйте в карточке пользователя (скрыть профиль, убрать картинку, бан).'));
+  adSetCount('stfRepTab','Жалобы', d.pending);
+  if(!d.items.length){ box.appendChild(pfMk('div','stf-state','Жалоб нет.')); return; }
+  d.items.forEach(it => {
+    const card = pfMk('div','stf-card stf-rep '+it.status+(it.by==='auto' ? ' auto' : '')), inf = pfMk('div','inf'), top = pfMk('div','stf-bantop');
+    top.appendChild(pfMk('b',null,it.targetName || it.target)); top.appendChild(adChip(PF_REP[it.reason] || it.reason,'info'));
+    const auto = it.by==='auto';
+    top.appendChild(it.status==='pending' ? adChip('На рассмотрении','warn') : it.status==='accepted' ? adChip('Принята','ok') : adChip(auto ? 'Отклонена автоматически' : 'Отклонена','mute'));
+    inf.appendChild(top);
+    inf.appendChild(pfMk('div','stf-meta','От: '+(it.reporterName || it.reporter)+' · '+adDate(it.at)+' · Discord ID профиля: '+it.target));
+    if(it.comment) inf.appendChild(pfMk('div','stf-quote','«'+it.comment+'»'));
+    const open = adBtn('Открыть пользователя', () => { adTab('users'); pfEl('stfId').value = it.target; adFind(); });
+    if(it.status==='pending'){
+      const total = Math.max(1, it.expiresAt - it.at), left = it.expiresAt - Date.now(), pct = Math.max(0, Math.min(100, Math.round(left/total*100)));
+      const tm = pfMk('div','stf-time'); tm.appendChild(pfMk('i')); tm.firstChild.style.width = pct+'%'; if(pct < 25) tm.classList.add('low'); inf.appendChild(tm);
+      inf.appendChild(pfMk('div','stf-meta', left > 0 ? 'Осталось на рассмотрение: '+adLeft(left)+'. Потом жалоба отклонится сама.' : 'Срок вышел: при обновлении жалоба будет отклонена.'));
+      const nr = pfMk('div','stf-row'), note = pfMk('input','input-text grow'); note.placeholder = 'Заметка (необязательно)'; note.maxLength = 80; nr.appendChild(note); inf.appendChild(nr);
+      const btns = pfMk('div','stf-row');
+      const decide = async act => { if(await adCall('PUT','/api/admin/reports',{ target:it.target, reporter:it.reporter, action:act, note:note.value }, act==='accept' ? 'Жалоба принята' : 'Жалоба отклонена')) adLoadReports(); };
+      btns.appendChild(adBtn('Принять', () => decide('accept'), 'stf-primary')); btns.appendChild(adBtn('Отклонить', () => decide('reject'), 'stf-danger')); btns.appendChild(open);
+      inf.appendChild(btns);
+    } else {
+      inf.appendChild(pfMk('div','stf-meta',(it.status==='accepted' ? 'Принята' : auto ? 'Отклонена автоматически' : 'Отклонена')+(!auto && it.byName ? ' · '+it.byName : '')+' · '+adDate(it.decidedAt)+(it.note ? ' · '+it.note : '')));
+      const rw = pfMk('div','stf-row'); rw.appendChild(open); inf.appendChild(rw);
+    }
+    card.appendChild(inf); box.appendChild(card);
   });
 }
 
 /* ----- журнал действий модераторов: новые сверху, порциями при прокрутке ----- */
-const AD_ACTS = { ban:'Бан', unban:'Снятие бана', delete_profile:'Удаление профиля', delete_img:'Удаление картинки', hide_profile:'Скрытие профиля', unhide_profile:'Возврат профиля', grant_badge:'Выдача бейджа', revoke_badge:'Снятие бейджа', ai_block:'ИИ отклонил картинку', ai_approve:'Одобрена после проверки', ai_reject:'Удалена после проверки', case_role:'Роль из кейса', case_fail:'Сбой кейса (деньги возвращены)' };
+const AD_ACTS = { ban:'Бан', unban:'Снятие бана', delete_profile:'Удаление профиля', delete_img:'Удаление картинки', hide_profile:'Скрытие профиля', unhide_profile:'Возврат профиля', grant_badge:'Выдача бейджа', revoke_badge:'Снятие бейджа', ai_block:'ИИ отклонил картинку', ai_approve:'Одобрена после проверки', ai_reject:'Удалена после проверки', case_role:'Роль из кейса', case_fail:'Сбой кейса (деньги возвращены)', report_accept:'Жалоба принята', report_reject:'Жалоба отклонена', report_expired:'Жалоба отклонена автоматически', ad_unavailable:'Поиск рекламы недоступен' };
 const AD_LOG = { cursor:null, loading:false, done:false, n:0 };
 function adLogDetail(l){
   const kindImg = l.k==='banner' ? 'баннер' : l.k==='bg' ? 'фон' : (l.k || '');
   const p = [];
-  if(l.act==='ban'){ p.push(l.k==='site' ? 'вход закрыт' : 'профиль запрещён'); p.push(l.u ? 'до '+adDate(l.u) : 'навсегда'); if(l.r) p.push('причина: '+l.r); }
+  if(l.act==='ban'){ p.push(l.k==='site' ? 'вход закрыт' : 'профиль скрыт'); p.push(l.u ? 'до '+adDate(l.u) : 'навсегда'); if(l.r) p.push('причина: '+l.r); }
   else if(l.act==='unban') p.push(l.k==='site' ? 'вход' : l.k==='profile' ? 'профиль' : '');
   else if(l.act==='grant_badge' || l.act==='revoke_badge') p.push(PF_NAMES[l.k] || l.k || '');
   else if(l.act==='case_role' || l.act==='case_fail'){ p.push('кейс: '+(l.k||'')); if(l.r) p.push(l.r); }
+  else if(l.act==='report_accept' || l.act==='report_reject' || l.act==='report_expired'){ p.push(PF_REP[l.k] || l.k || ''); if(l.r) p.push(l.r); }
+  else if(l.act==='hide_profile' || l.act==='ai_reject' || l.act==='delete_img'){ if(l.k) p.push(kindImg); if(l.r) p.push('причина: '+l.r); }
+  else if(l.act==='ad_unavailable'){ p.push(kindImg); if(l.r) p.push(l.r); }
   else if(l.act==='ai_block'){ p.push(kindImg); const c = pfCatText(String(l.r||'').split(',')); if(c) p.push(c); }
   else if(l.k) p.push(kindImg);
   return p.filter(Boolean).join(' · ');
 }
+const AD_TONE = { ban:'bad', hide_profile:'warn', delete_img:'bad', delete_profile:'bad', ai_block:'bad', ai_reject:'warn', report_reject:'mute', report_expired:'mute', unban:'ok', unhide_profile:'ok', ai_approve:'ok', report_accept:'ok', grant_badge:'ok', revoke_badge:'warn', ad_unavailable:'warn', case_fail:'bad', case_role:'info' };
 function adLogRow(l){
   const row = pfMk('div','stf-lrow'), act = AD_ACTS[l.act] || l.act;
   const who = l.by==='ai' ? 'ИИ-проверка' : (l.byName || l.by || '');
   row.dataset.q = (act+' '+who+' '+(l.tn||'')+' '+(l.tid||'')+' '+adLogDetail(l)).toLowerCase(); row.dataset.act = l.act;
   row.appendChild(pfMk('span','t',adDate(l.t)));
-  row.appendChild(pfMk('span','',who));
-  row.appendChild(pfMk('span','act'+(l.by==='ai' ? ' ai' : ''),act));
+  const ac = pfMk('span','act'); ac.appendChild(adChip(act, AD_TONE[l.act] || 'mute')); row.appendChild(ac);
+  row.appendChild(pfMk('span','who',who));
   const tg = pfMk('span','det');
   if(l.tid && PF_ID_RE.test(l.tid)){ const a = pfMk('a',null,(l.tn || l.tid)); a.title = 'Discord ID: '+l.tid; a.addEventListener('click', () => { adTab('users'); pfEl('stfId').value = l.tid; adFind(); }); tg.appendChild(a); const d = adLogDetail(l); if(d) tg.appendChild(document.createTextNode(' — '+d)); }
   else tg.textContent = adLogDetail(l);
@@ -4942,7 +5308,7 @@ function adLogsFilter(){
 }
 function adLogsReset(){
   const box = pfEl('stfLogs'); box.textContent = '';
-  box.appendChild(pfMk('p','pf-hint','Действия модераторов и ИИ-проверки. Записи хранятся ограниченное время (по умолчанию 90 дней).'));
+  box.appendChild(pfMk('p','stf-hint','Действия модераторов и ИИ-проверки. Записи хранятся ограниченное время (по умолчанию 90 дней).'));
   const bar = pfMk('div','stf-row'), q = pfMk('input','input-text grow'); q.id = 'stfLogQ'; q.placeholder = 'Поиск по нику, ID, модератору или действию среди загруженных';
   const sel = document.createElement('select'); sel.className = 'input-text'; sel.id = 'stfLogAct';
   const o0 = document.createElement('option'); o0.value = ''; o0.textContent = 'Все действия'; sel.appendChild(o0);
@@ -4978,7 +5344,7 @@ async function adLoadBadges(){
   const box = pfEl('stfBadges'); box.textContent = ''; box.appendChild(pfMk('div','stf-state','Загрузка…'));
   const d = await adCall('GET','/api/admin/badges'); box.textContent = '';
   if(!d){ box.appendChild(pfMk('div','stf-state','Не удалось загрузить каталог.')); return; }
-  box.appendChild(pfMk('p','pf-hint','Каталог только для просмотра. Цены и доступность бейджей задаются в настройках Worker (переменная BADGES_SHOP), в админ-панели их менять нельзя. Выдать или забрать бейдж у игрока можно на вкладке «Игроки».'));
+  box.appendChild(pfMk('p','pf-hint','Каталог только для просмотра. Цены и доступность бейджей задаются в настройках Worker (переменная BADGES_SHOP), в админ-панели их менять нельзя. Выдать или забрать бейдж у пользователя можно на вкладке «Пользователи».'));
   const wrap = pfMk('div','stf-scroll'); const t = pfMk('table','stf-table');
   const hr = t.createTHead().insertRow(); ['','Бейдж','Цена','В продаже'].forEach(h => hr.appendChild(pfMk('th',null,h)));
   const tb = t.createTBody();

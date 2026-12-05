@@ -32,10 +32,11 @@
     try { history.replaceState(null, '', location.pathname + location.search + (/^#(u\/[\w-]+|admin)$/.test(back) ? back : '')); } catch (e) {}
   }
 
-  function goGate(reason) {
+  /* detail и until нужны только для бана: причина и срок блокировки показываются на странице входа */
+  function goGate(reason, detail, until) {
     // запоминаем ссылку на профиль (#u/ID), чтобы после входа открыть именно её
     try { if (/^#(u\/[\w-]+|admin)$/.test(location.hash)) sessionStorage.setItem('isr-after', location.hash); } catch (e) {}
-    location.replace(GATE_PAGE + (reason ? '?reason=' + reason : ''));
+    location.replace(GATE_PAGE + (reason ? '?reason=' + reason + (detail ? '&why=' + encodeURIComponent(String(detail).slice(0, 200)) : '') + (until ? '&until=' + Number(until) : '') : ''));
   }
   /* Возвращает { user } если пускаем, иначе { reason } (reason может быть пустым: просто нужен вход). */
   function check() {
@@ -46,7 +47,7 @@
       if (r.status === 401) { store.del(); return { reason: null }; }
       if (r.status === 403) {
         return r.json().catch(function () { return {}; }).then(function (d) {
-          store.del(); return { reason: d.error || 'no_role', detail: d.reason || '' };
+          store.del(); return { reason: d.error || 'no_role', detail: d.reason || '', until: d.until || null };
         });
       }
       throw new Error('worker ' + r.status);
@@ -151,14 +152,14 @@
       positionBadge();
     }
     if (showLogin) {
-      var lg = mk('a', 'b-login', 'Войти'); lg.href = window.ISRGate.loginUrl();
+      var lg = dcButton('Войти через Discord', window.ISRGate.loginUrl()); lg.classList.add('sm');                // кнопка в стиле Discord
       lg.addEventListener('click', function () { try { if (/^#(u\/[\w-]+|admin)$/.test(location.hash)) sessionStorage.setItem('isr-after', location.hash); } catch (e) {} });
       el.appendChild(lg); place(); return;
     }
 
     // кнопка-плашка: аватар + ник
     var main = mk('button', 'b-main'); main.type = 'button'; main.title = 'Профиль Discord';
-    var name = user.name || 'Игрок';
+    var name = user.name || 'Пользователь';
     var ava;
     if (user.avatar && /^[a-zA-Z0-9_]+$/.test(user.avatar) && /^\d+$/.test(user.id)) {
       ava = document.createElement('img'); ava.className = 'b-ava'; ava.alt = '';
@@ -203,8 +204,36 @@
     place();
   }
 
+  /* Кнопка «Войти через Discord» в стиле Discord (фирменный синий, скруглённая, логотип слева).
+     Стили вставляются отсюда, поэтому кнопка одинаково выглядит на плашке, на странице входа (gate.html) и в профилях. */
+  var DC_PATH = 'M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z';
+  function injectDcStyle() {
+    if (document.getElementById('isr-dc-style')) return;
+    var st = document.createElement('style'); st.id = 'isr-dc-style';
+    st.textContent =
+      ".dc-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;min-height:46px;padding:0 24px;border:0;border-radius:8px;background:#5865F2;color:#fff;" +
+      "font:600 15px/1 'IBM Plex Sans','Segoe UI',system-ui,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none;cursor:pointer;" +
+      "box-shadow:0 2px 0 rgba(0,0,0,.28),0 10px 24px -10px rgba(88,101,242,.8);transition:background .15s,transform .12s,box-shadow .15s}" +
+      ".dc-btn:hover{background:#4752C4;color:#fff}.dc-btn:active{background:#3C45A5;transform:translateY(1px);box-shadow:0 1px 0 rgba(0,0,0,.28)}" +
+      ".dc-btn:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #5865F2}" +
+      ".dc-btn svg{width:24px;height:24px;fill:#fff;flex:none}.dc-btn.off{opacity:.45;pointer-events:none}.dc-btn.noicon svg{display:none}" +
+      ".dc-btn.sm{min-height:36px;padding:0 14px;font-size:13px;gap:8px;border-radius:6px}.dc-btn.sm svg{width:20px;height:20px}.dc-btn.full{width:100%;max-width:360px}" +
+      "@media (prefers-reduced-motion:reduce){.dc-btn{transition:none}}";
+    (document.head || document.documentElement).appendChild(st);
+  }
+  function dcButton(text, href) {
+    injectDcStyle();
+    var a = document.createElement('a'); a.className = 'dc-btn'; a.href = href || '#';
+    var ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true'); p.setAttribute('d', DC_PATH); svg.appendChild(p); a.appendChild(svg);
+    var s = document.createElement('span'); s.textContent = text || 'Войти через Discord'; a.appendChild(s);
+    return a;
+  }
+  injectDcStyle();
+
   window.ISRGate = {
     workerUrl: WORKER_URL,
+    dcButton: dcButton,
     token: function () { return store.get(); },
     configured: WORKER_URL.indexOf('ВАШ-') === -1,
     loginUrl: function () { return WORKER_URL + '/auth/login?return=' + encodeURIComponent(location.origin); },
@@ -224,7 +253,7 @@
   document.documentElement.appendChild(hide);
 
   evaluate().then(function (res) {
-    if (denied(res)) return goGate(res.reason);
+    if (denied(res)) return goGate(res.reason, res.detail, res.until);
     window.ISR_USER = res.user || null;
     hide.remove();
     renderBadge(res.user || null, !!res.open);
@@ -234,7 +263,7 @@
     var recheck = function () {
       if (document.hidden) return;                  // вкладка в фоне: не тратим запросы (при возврате проверим сразу)
       evaluate().then(function (r) {
-        if (denied(r)) return goGate(r.reason);
+        if (denied(r)) return goGate(r.reason, r.detail, r.until);
         window.ISR_USER = r.user || null;
         renderBadge(r.user || null, !!r.open);
       }).catch(function () {});
